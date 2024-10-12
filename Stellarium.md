@@ -18,7 +18,7 @@ To import coordinates of an object or view from stellarium you must first enable
 * Restart Stellarium to be sure everything is loaded correctly.
 
 * You can check all is working correctly by selecting an item in stellarium and then Alt-Tabbing (or using the non-fullscreen button
-![Screenshot 2024-10-12 200731](https://github.com/user-attachments/assets/3767e05d-be80-4788-bd9f-33fa5b450d18)) out to a browser and entering the following URL, you should receive a JSON reply detailing the object you selected. [http://localhost:8090/api/objects/info?format=json](http://localhost:8090/api/objects/info?format=json)
+![Screenshot 2024-10-12 200731](https://github.com/user-attachments/assets/3767e05d-be80-4788-bd9f-33fa5b450d18)) out to a web browser and entering the following URL, you should receive a JSON reply detailing the object you selected. [http://localhost:8090/api/objects/info?format=json](http://localhost:8090/api/objects/info?format=json)
 
 
 Once Stellarium is confirmed to be working correctly you can proceed to setting up SSC/Alp.
