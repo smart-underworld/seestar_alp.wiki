@@ -25,4 +25,8 @@ Once Stellarium is confirmed to be working correctly you can proceed to setting 
 
 In the SSC Config section enter the IP address of the machine running Stellarium in ST Host, and the port you noted / entered earlier in ST Port and click save at the bottom of the page.
 
+Retrieving coordinates is as simple as selecting an item or moving the camera view to an area in Stellarium and then clicking the retreive button in SSC.
+
+![Screenshot 2024-10-12 201653](https://github.com/user-attachments/assets/c6fbcd56-0567-489c-a520-0589bba2726d)
+
 
