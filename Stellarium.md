@@ -13,9 +13,6 @@ To import coordinates of an object or view from stellarium you must first enable
 * Once again open the configuration window and scroll down to "Load at Startup" and click Configure.
 * In the new window, select "Server enabled" and "Enable automatically on startup", also make a note of the port (usually 8090) or change the port to one that fits your preferred setup.
 
-![image](https://github.com/user-attachments/assets/da880873-775a-4838-963c-ea1a295c6be8)
-
-
 ![Screenshot 2024-10-12 193802](https://github.com/user-attachments/assets/f0c3e44f-066c-42ad-ad9c-6b8b2af439a5)
 
 * Restart Stellarium to be sure everything is loaded correctly.
@@ -80,6 +77,8 @@ Once that is done (from README.md noted above):
 will update every couple of seconds.
 
 If you click on an object and then access the telescope control, you can select "current object" and "slew"
+
+![image](https://github.com/user-attachments/assets/e37b3cfc-9be5-49b1-953b-1efaa7d1d0b6)
 
 ![image](https://github.com/user-attachments/assets/d8ddc511-ab90-4d8f-a826-1103fef06adf)
 
