@@ -2,16 +2,23 @@
 
 To import coordinates of an object or view from stellarium you must first enable remote control.
 
-* Open stellarium and select the configuration window on the left hand edge.
+* Open Stellarium and select the Configuration window on the left hand edge.
  
 ![Screenshot 2024-10-12 193657](https://github.com/user-attachments/assets/0a246c32-1eb3-4464-8ccd-d039a3e18e07)
 
-* Scroll down to and select remote control, select "Load at Startup" then restart Stellarium.
+* Choose "Plugins" tab
+* Scroll down in the left selection window to "Remote Control" 
+* Tick "Load at Startup" in the "Options" at the bottom
+* Choose "Main" tab
+* Click "Save settings" then restart Stellarium.
 
 ![Screenshot 2024-10-12 193746](https://github.com/user-attachments/assets/cbbd2a29-3394-4c4d-8920-fba28e2a3896)
 
-* Once again open the configuration window and scroll down to "Load at Startup" and click Configure.
+* Once again open the configuration window 
+* Goto "Plugins / Remote Control" 
+* Scroll down to "Options" and click Configure.
 * In the new window, select "Server enabled" and "Enable automatically on startup", also make a note of the port (usually 8090) or change the port to one that fits your preferred setup.
+* Click "Save settings"
 
 ![Screenshot 2024-10-12 193802](https://github.com/user-attachments/assets/f0c3e44f-066c-42ad-ad9c-6b8b2af439a5)
 
