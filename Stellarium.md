@@ -13,6 +13,9 @@ To import coordinates of an object or view from stellarium you must first enable
 * Once again open the configuration window and scroll down to "Load at Startup" and click Configure.
 * In the new window, select "Server enabled" and "Enable automatically on startup", also make a note of the port (usually 8090) or change the port to one that fits your preferred setup.
 
+![image](https://github.com/user-attachments/assets/da880873-775a-4838-963c-ea1a295c6be8)
+
+
 ![Screenshot 2024-10-12 193802](https://github.com/user-attachments/assets/f0c3e44f-066c-42ad-ad9c-6b8b2af439a5)
 
 * Restart Stellarium to be sure everything is loaded correctly.
