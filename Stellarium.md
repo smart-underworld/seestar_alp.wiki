@@ -29,4 +29,55 @@ Retrieving coordinates is as simple as selecting an item or moving the camera vi
 
 ![Screenshot 2024-10-12 201653](https://github.com/user-attachments/assets/c6fbcd56-0567-489c-a520-0589bba2726d)
 
+### Controlling Seestar from Stellarium
+Seestar can be controlled via Stellarium using the steps in /docker/README.md as a guide.  Running on Linux Mint/Ubuntu ("jammy") and using Stellarium-24.1-qt5-x86_64.AppImage :
+
+```
+mkfifo /tmp/seestar
+
+#assuming indi stuff is already installed ...
+indiserver -f /tmp/seestar &
+
+#install pyindi : #note that this is different than PyIndi and this
+# particular fork of the MMTObservatory source is more up-to-date
+pip install git+https://github.com/stefano-sartor/pyINDI.git
+
+#The expected location of a .dtd file appears to be under /device
+#The simplest approach for me (mconsidine) was to create a symlink where
+#  it is expected to where it is (which is a level higher)
+#So, in the system's site-packages/pyindi/device folder make a symlink via ln -s ../data data
+~/.local/lib/python3.10/site-packages/pyindi/device$ ln -s ../data data
+
+#in seestar_alp/indi folder :
+python3 start_indi_devices.py
+
+#in seestar_alp/ continue as usual
+python3 root_app.py
+```
+Once that is done (from README.md noted above):
+- In Stellarium, enable the Telescope Control plugin by clicking Load on startup  
+
+- Restart Stellarium, go to the Telescope Control plugin and click Configure  
+
+- Click Add New Telescope icon  
+
+- Click INDI/INDIGO  
+
+- Name the telescope Seestar (or whatever else you'd prefer)  
+
+- Select Equinox of the date (JNow) 
+
+- Leave INDI host settings at defaults and click Refresh Devices
+
+- You should see "Seestar Alpha" (or whatever you called it in your config.toml file) listed
+
+- Click OK and then Connect
+
+- You should now see the location of your Seestar on the Stellarium sky atlas. Its position
+will update every couple of seconds.
+
+If you click on an object and then access the telescope control, you can select "current object" and "slew"
+
+![image](https://github.com/user-attachments/assets/d8ddc511-ab90-4d8f-a826-1103fef06adf)
+
 
