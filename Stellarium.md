@@ -29,6 +29,8 @@ Retrieving coordinates is as simple as selecting an item or moving the camera vi
 
 ![Screenshot 2024-10-12 201653](https://github.com/user-attachments/assets/c6fbcd56-0567-489c-a520-0589bba2726d)
 
+***
+
 ### Controlling Seestar from Stellarium
 Seestar can be controlled via Stellarium using the steps in /docker/README.md as a guide.  Running on Linux Mint/Ubuntu ("jammy") and using Stellarium-24.1-qt5-x86_64.AppImage :
 
