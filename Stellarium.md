@@ -58,6 +58,7 @@ pip install git+https://github.com/stefano-sartor/pyINDI.git
 ~/.local/lib/python3.10/site-packages/pyindi/device$ ln -s ../data data
 
 #in seestar_alp/indi folder :
+#edit this .py script to correctly point to the files mentioned. Then ...
 python3 start_indi_devices.py
 
 #in seestar_alp/ continue as usual
