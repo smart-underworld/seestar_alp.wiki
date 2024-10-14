@@ -53,12 +53,12 @@ pip install git+https://github.com/stefano-sartor/pyINDI.git
 
 #The expected location of a .dtd file appears to be under /device
 #The simplest approach for me (mconsidine) was to create a symlink where
-#  it is expected to where it is (which is a level higher)
+#  it is expected to be, pointing to where it is (which is a level higher)
 #So, in the system's site-packages/pyindi/device folder make a symlink via ln -s ../data data
 ~/.local/lib/python3.10/site-packages/pyindi/device$ ln -s ../data data
 
 #in seestar_alp/indi folder :
-#edit this .py script to correctly point to the files mentioned. Then ...
+#edit or copy and edit this .py script to correctly point to the files mentioned. Then run it ...
 python3 start_indi_devices.py
 
 #in seestar_alp/ continue as usual
