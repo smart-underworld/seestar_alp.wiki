@@ -18,7 +18,7 @@ If the config.toml is edited and saved then the seestar\_alp service must be res
 
 Instead of editing the config.toml file directly many of the configuration settings can be modified from a webpage within SCC. This is generally the easier way to change settings.
 
-Goto the **Functions | SCC config** page
+Goto the **Functions | SCC config** page to make configuration edits from the website.
 
 Press **SAVE** at the bottom of the page to write your settings to the config file. Many of the changes made from the webpage will take immediate effect without needing to restart the seestar service.    \[TODO check which edits would still need a restart]
 
@@ -60,7 +60,7 @@ Enable/Disable the display of twilight time information on the Planning page
 If enabled SSC will display additional pages/options which are currently under development and not fully released e.g. Live view is currently an experimental feature
 
 **Commands Confirm Dialog**  
-f you prefer to confirm any command on the Commands page before it is sent then tick this option
+If you prefer to confirm any command on the Commands page before it is sent then tick this option
 
 **Save star preview frames  Save frames base dir**   
 Experimental features for Live view page
