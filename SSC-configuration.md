@@ -110,7 +110,7 @@ When the anti-dew heater is turned on this settings controls the power of the he
 
 **Scope\_aim\_lat & Scope\_aim\_lon**  
 These are NOT related to your geographical position, instead they determine where the Seestar arm will be pointed after the startup command.  
-For an **Alt/Az mounted** Seestar scope\_aim\_lat will be the altitude above the horizon and scope\_aim\_lon will be the compass bearing.  
+For an **Alt/Az mounted** Seestar scope\_aim\_lat will be the altitude above the horizon and scope\_aim\_lon will be the bearing relative to the starting position.  
 For an **EQ mounted** Seestar the coordinates refer to the Celestial Equator  
 
 
