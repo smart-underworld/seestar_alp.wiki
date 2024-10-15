@@ -20,7 +20,7 @@ Instead of editing the config.toml file directly many of the configuration setti
 
 Goto the **Functions | SCC config** page to make configuration edits from the website.
 
-Press **SAVE** at the bottom of the page to write your settings to the config file. Many of the changes made from the webpage will take immediate effect without needing to restart the seestar service.    \[TODO check which edits would still need a restart]
+Press **SAVE** at the bottom of the page to write your settings to the config file. Many of the changes made from the webpage will take immediate effect without needing to restart the seestar service. The Networking section in particular, is one that will require a restart.   \[TODO check which other edits would still need a restart]
 
 The sections below describe the function of each part of the config file
 
