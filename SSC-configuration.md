@@ -1,6 +1,4 @@
 <!--StartFragment-->
-
-
 # Configuring SSC
 
 DRAFT - WORK IN PROGRESS
