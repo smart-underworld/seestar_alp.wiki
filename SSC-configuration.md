@@ -25,6 +25,7 @@ Press **SAVE** at the bottom of the page to write your settings to the config fi
 The sections below describe the function of each part of the config file
 
 ## Network
+![image](https://github.com/user-attachments/assets/4e6f38a7-05ba-4705-8ec8-a9ac87d30ac0)
 
 Controls the basic network settings used for Seestar communication and (optional) Stellarium communication
 
