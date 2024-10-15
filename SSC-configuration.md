@@ -101,7 +101,10 @@ Whether the narrowband LP filter will be turned on by default. Note: in most cas
 The duration (in msec) of each Seestar image exposure i.e. 10000 = 10 sec exposuresDither enabled The seestar normally dithers images to avoid hot/cold pixels affecting the image stacking results. Turning this off will avoid wasted time when the Seestar would have moved but will generally degrade stacked images.
 
 **Dither length pixels**   
-How many pixels the Seestar moves when ditheringDither frequency How often dithering will happen e.g. 10 will mean a dither movement after 10 frames. 
+How many pixels the Seestar moves when dithering.
+
+**Dither frequency**  
+How often dithering will happen e.g. 10 will mean a dither movement after 10 frames. 
  
 **_TIP:_** _Increasing the dither frequency will generally result in more useful frames being stacked_ 
 
