@@ -16,6 +16,6 @@ Github https://github.com/smart-underworld
 
 When the Seestar is powered up Seestar_alp should always be the first thing that connects to it. This ensures that Seestar_alp is treated as the Master device and can send commands to the S50.  After initialization you can also connect with the normal Seestar App from mobile phone/tablet e.g. to view live images. 
 
-If you connect in the wrong order i.e. App first then Seestar_alp will probably fail to send commands because it will be in Guest mode on the S50.
+If you connect in the wrong order i.e. App first then Seestar_alp will probably fail to send commands because it will be in Guest mode on the S50. If the App has connected then it may stay running in the background on the mobile device and need to to forced stop from App settings.
 
 Note: this behaviour by the ZWO firmware is a developing change and may be different when the Mosaic Beta firmware is released,
