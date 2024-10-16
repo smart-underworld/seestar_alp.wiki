@@ -38,54 +38,63 @@ Retrieving coordinates is as simple as selecting an item or moving the camera vi
 
 
 # Controlling Seestar from Stellarium
-Seestar can be controlled via Stellarium using the steps in /docker/README.md as a guide.  Running on Linux Mint/Ubuntu ("jammy") and using Stellarium-24.1-qt5-x86_64.AppImage :
+Seestar can be controlled via Stellarium using the following steps (which happen to be from a README.md related to docker.  But docker is not used or needed in this approach).  Running on Linux Mint/Ubuntu ("jammy") and using Stellarium-24.1-qt5-x86_64.AppImage :
 
 ```
+#from a command line; this only needs to be done once when first getting Stellarium running
 mkfifo /tmp/seestar
 
-#assuming indi stuff is already installed ...
+#assuming indi libary is already installed, do this;  this only needs to be done once when first getting Stellarium running
 indiserver -f /tmp/seestar &
 
 #install pyindi : #note that this is different than PyIndi and this
 # particular fork of the MMTObservatory source is more up-to-date
+#this only needs to be done once before getting Stellarium running
+
 pip install git+https://github.com/stefano-sartor/pyINDI.git
 
 #The expected location of a .dtd file appears to be under /device
 #The simplest approach for me (mconsidine) was to create a symlink where
 #  it is expected to be, pointing to where it is (which is a level higher)
 #So, in the system's site-packages/pyindi/device folder make a symlink via ln -s ../data data
+#this only needs to be done once before getting Stellarium running
+
 ~/.local/lib/python3.10/site-packages/pyindi/device$ ln -s ../data data
 
 #in seestar_alp/indi folder :
-#edit or copy and edit this .py script to correctly point to the files mentioned. Then run it ...
+#edit or copy and edit this .py script to correctly point to the files mentioned. Then run it at the
+# start of each session where you want to run Stellarium
+
 python3 start_indi_devices.py
 
 #in seestar_alp/ continue as usual
 python3 root_app.py
+
 ```
-Once that is done (from README.md noted above):
-- In Stellarium, enable the Telescope Control plugin by clicking Load on startup  
+Once that is done, these following steps need to be stepped through to set up a telescope in Stellarium.
+1: In Stellarium, enable the Telescope Control plugin by clicking Load on startup  
 
-- Restart Stellarium, go to the Telescope Control plugin and click Configure  
+2: Restart Stellarium, go to the Telescope Control plugin and click Configure  
 
-- Click Add New Telescope icon  
+3: Click Add New Telescope icon  
 
-- Click INDI/INDIGO  
+4: Click INDI/INDIGO  
 
-- Name the telescope Seestar (or whatever else you'd prefer)  
+5: Name the telescope Seestar (or whatever else you'd prefer)  
 
-- Select Equinox of the date (JNow) 
+6: Select Equinox of the date (JNow) 
 
-- Leave INDI host settings at defaults and click Refresh Devices
+7: Leave INDI host settings at defaults and click Refresh Devices
 
-- You should see "Seestar Alpha" (or whatever you called it in your config.toml file) listed
+- You should now see "Seestar Alpha" (or whatever you called it in your config.toml file) listed as a device when pulling
+  up the telescope configuation dialog in Stellarium (e.g. Ctrl-0 then select "Configure Telescopes...")
 
-- Click OK and then Connect
+- Select the Seestar, then click "Connect"
 
 - You should now see the location of your Seestar on the Stellarium sky atlas. Its position
 will update every couple of seconds.
 
-If you click on an object and then access the telescope control, you can select "current object" and "slew"
+If you click on an object and then access the telescope control (e.g. Ctrl-0), you can select "current object" and "slew"
 
 ![image](https://github.com/user-attachments/assets/e37b3cfc-9be5-49b1-953b-1efaa7d1d0b6)
 
