@@ -118,7 +118,10 @@ When the anti-dew heater is turned on this settings controls the power of the he
 **Scope\_aim\_lat & Scope\_aim\_lon**  
 These are NOT related to your geographical position, instead they determine where the Seestar arm will be pointed after the startup command.  
 For an **Alt/Az mounted** Seestar scope\_aim\_lat will be the altitude above the horizon and scope\_aim\_lon will be the bearing relative to the starting position.  
-For an **EQ mounted** Seestar the coordinates refer to the Celestial Equator  
+For an **EQ mounted** Seestar the coordinates refer to the Celestial Equator
+
+Note: scope_aim_lon of 180 will face the scope to the reverse of where it is set when turned on.  
+scope_aim_lat of 0 is the horizon which is the plane of the bottom of the seestar. Maximum scope_aim_lat is 80 as the scope cannot point straight up in Alt/Az mode.  
 
 
 ## Seestars
@@ -131,7 +134,9 @@ If you only have a single Seestar on your network then the ip\_address can be gi
 
 **TIP:** _If you regularly change the number of Seestars you want to control e.g. using friends or club members devices then you will find it easier to manage if you configure the DHCP server on your network to always allocate the same IP address to each device. This will mean you do not have to edit the config.toml file for every session._
 
-Optionally each Seestar may be given a different scope\_aim\_alt and scope\_aim\_lon - these override the default values in the seestar\_initialisation section and allow each Seestar to point to a different part of the sky after startup.\
+Optionally each Seestar may be given a different scope\_aim\_alt and scope\_aim\_lon - these override the default values in the seestar\_initialisation section and allow each Seestar to point to a different part of the sky after startup.
+
+Entries for additional Seestars should be commented out unless you plan to connect them otherwise you may find some delayts in the webpages as Seestar_alp will keep trying to communicate with them.
 
 `[[seestars]]`  
 `name = "Seestar Alpha"`  
