@@ -1,3 +1,7 @@
+# Recommended version
+
+The currently recommended version of stellarium is 24.3 qt5
+
 # Importing Coordinates
 
 To import coordinates of an object or view from stellarium you must first enable remote control.
