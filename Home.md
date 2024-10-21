@@ -11,3 +11,5 @@ For newbies without much technical background, I highly recommend you start with
 
 https://github.com/smart-underworld/seestar_alp/tree/main/raspberry_pi
 
+# Tips
+See the right sidebar for tips and FAQ
