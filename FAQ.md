@@ -18,4 +18,9 @@ When the Seestar is powered up Seestar_alp should always be the first thing that
 
 If you connect in the wrong order i.e. App first then Seestar_alp will probably fail to send commands because it will be in Guest mode on the S50. If the App has connected then it may stay running in the background on the mobile device and need to to forced stop from App settings.
 
-Note: this behaviour by the ZWO firmware is a developing change and may be different when the Mosaic Beta firmware is released,
+Note: this behaviour by the ZWO firmware is a developing change and may be different when the Mosaic Beta firmware is released.
+
+# Raspberry Pi supported Operating System
+
+On a Raspberry Pi you need to install a 64-bit OS - either Lite version or with the Desktop GUI.   32-bit OS is not supported.
+
