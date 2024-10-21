@@ -14,7 +14,7 @@ Once your config.toml file is all setup to you satisfaction, you can now start y
 
 ## Your daily session routine
 
-After you boor up your Seestar, run the start_up sequence, with all options turned on.
+After you boot up your Seestar, run the start_up sequence, with all options turned on.
 
 Once this step is done, you can now run your scheduler to capture any series of targets you want.
 
