@@ -20,7 +20,20 @@ If you connect in the wrong order i.e. App first then Seestar_alp will probably 
 
 Note: this behaviour by the ZWO firmware is a developing change and may be different when the Mosaic Beta firmware is released.
 
-# Raspberry Pi supported Operating System
+# Raspberry Pi supported Operating Systems
 
-On a Raspberry Pi you need to install a 64-bit OS - either Lite version or with the Desktop GUI.   32-bit OS is not supported.
+On a Raspberry Pi you need to install a 64-bit OS - either Bookworm Lite version or with the Desktop GUI.   32-bit OS is not supported.
+
+Generally it is a good idea to keep the OS up to date with patches. On the Desktop version this can be done using this icon when updates are available
+![image](https://github.com/user-attachments/assets/998b48e0-cc88-42ed-a574-2f4c382f5dd5)
+
+# How to force an update on Raspberry Pi
+
+On a Pi seestar_alp is usally updated simply by running the update.sh script in the raspberry_pi folder.  However, sometimes on major updates the script itself needs to be updated before you run it (e.g. you may receiver errors during the update).  In this case use the following commands
+
+`cd ~/seestar_alp`  
+`git pull`  
+`./raspberry_pi/update.sh --force`  
+
+
 
