@@ -1,9 +1,8 @@
 <!--StartFragment-->
 
+WORK IN PROGRESS
 
-DRAFT - WORK IN PROGRESS
-
-Written for version V2.1.1-77    2024-10-15
+Written for version V2.2.1-2    2024-10-22
 
 ## Overview
 
@@ -87,7 +86,8 @@ Controls how much log information is saved - leave at the default INFO unless yo
 This allows you to choose the location of log files e.g. by setting to “logs/” the files will be written in the seestar\_alp/logs folder
 
 ## Seestar\_initialization
-![image](https://github.com/user-attachments/assets/a1913a1a-1c27-495e-aff9-7b4d69379347)
+![image](https://github.com/user-attachments/assets/2132925f-656a-48c1-8f0e-538798b66f5f)
+
 
 When a Seestar is connected and sent the initialization command a number of options will be set in the Seestar, this sections controls those commands.
 
@@ -123,6 +123,9 @@ For an **EQ mounted** Seestar the coordinates refer to the Celestial Equator
 Note: scope_aim_lon of 180 will face the scope to the reverse of where it is set when turned on.  
 scope_aim_lat of 0 is the horizon which is the plane of the bottom of the seestar. Maximum scope_aim_lat is 80 as the scope cannot point straight up in Alt/Az mode.  
 
+**Scope in EQ mode**  
+Tick if your Seestar is EQ mounted instead of Alt/Az.  If this is ticked then the correct commands will be sent to the Seestar to enable it to image below what it thinks is the horizon.
+
 
 ## Seestars
 
@@ -146,6 +149,7 @@ Entries for additional Seestars should be commented out unless you plan to conne
 `# You can specify the following settings to override those found in the seestar_initialization section on a per-device level`  
 `#scope_aim_lat = 60          # start up latitude in degrees -90 to 80 (override default)`  
 `#scope_aim_lon = 20          # start up longitude in degrees 0 to 360 (override default)`  
+`#is_EQ_mode = false          # can be used to override default ` 
 
 `#[[seestars]]`  
 `#name = "Seestar Beta"`  
