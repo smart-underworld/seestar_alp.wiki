@@ -92,6 +92,8 @@ Once that is done, these following steps need to be stepped through to set up a 
 
 7: Leave INDI host settings at defaults and click Refresh Devices
 
+- NOTE: Raspberry Pi users should replace 'localhost' in the INDI dialog with the IP address / host name of their Pi
+
 - You should now see "Seestar Alpha" (or whatever you called it in your config.toml file) listed as a device when pulling
   up the telescope configuation dialog in Stellarium (e.g. Ctrl-0 then select "Configure Telescopes...")
 
