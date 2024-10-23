@@ -17,7 +17,7 @@
 # Step 3 - Extract
 * Since the file is in .zip format, you will need to extract it before we can use the application.<br>
 * The default download location in Windows will be the Downloads folder. You will find the win_seestar_alp.zip there, unless you specified elsewhere.<br>
-* Right click on the win_seetar_alp.zip and click Extract All from the menu.<br>
+* Right click on the win_seestar_alp.zip and select Extract All from the menu.<br>
 * Choose where you would like to extract the files. I typically leave this on the Default settings and just click Extract.<br>
 * If you left the default settings, your win_seestar_alp folder will appear in the Downloads folder now without the .zip extension.
 
@@ -26,7 +26,7 @@
 # Step 4 - Set-up
 * Verify your new extracted folder contains a folder labeled "_internal" and a file labeled "seestar_alp". If you do not see these, it is likely your anti-virus has blocked and removed them. Refer to the bottom of this page for anti-virus specific links to help troubleshoot.<br>
 * Double click on the seestar_alp.exe to run for the first time.
-* A terminal screen will pop up. Wait until you see Startup Complete before moving on. **DO NOT CLOSE THIS WINDOW**<br>
+* A terminal screen will pop up. Wait until you see **Startup Complete** before moving on. **DO NOT CLOSE THIS WINDOW**<br>
 * This terminal window is what runs the application for you so you can access it via a web browser. So just minimize it and don't close it.<br>
 * Open a browser and navigate to http://localhost:5432/
 
