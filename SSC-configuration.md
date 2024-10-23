@@ -116,12 +116,14 @@ How often dithering will happen e.g. 10 will mean a dither movement after 10 fra
 When the anti-dew heater is turned on this settings controls the power of the heater on a 0 to 100 scale.
 
 **Scope\_aim\_lat & Scope\_aim\_lon**  
-These are NOT related to your geographical position, instead they determine where the Seestar arm will be pointed after the startup command.  
-For an **Alt/Az mounted** Seestar scope\_aim\_lat will be the altitude above the horizon and scope\_aim\_lon will be the bearing relative to the starting position.  
+These are NOT related to your geographical position, instead they determine where the Seestar arm will be pointed after the startup sequence command is issued.  
+For an **Alt/Az mounted** Seestar scope\_aim\_lat will be the altitude above the horizon and scope\_aim\_lon will be how many degrees (couter-clockwise) it will rotate relative to the starting position.  
 For an **EQ mounted** Seestar the coordinates refer to the Celestial Equator
 
 Note: scope_aim_lon of 180 will face the scope to the reverse of where it is set when turned on.  
-scope_aim_lat of 0 is the horizon which is the plane of the bottom of the seestar. Maximum scope_aim_lat is 80 as the scope cannot point straight up in Alt/Az mode.  
+scope_aim_lat of -90 is the arm closed position
+scope_aim_lat of 0 is the horizon which is the plane of the bottom of the seestar.   
+Maximum scope_aim_lat is +80 as the scope cannot point straight up in Alt/Az mode.  
 
 **Scope in EQ mode**  
 Tick if your Seestar is EQ mounted instead of Alt/Az.  If this is ticked then the correct commands will be sent to the Seestar to enable it to image below what it thinks is the horizon.
