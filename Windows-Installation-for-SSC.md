@@ -2,7 +2,7 @@
 * Read through the [README.md](https://github.com/smart-underworld/seestar_alp/blob/main/README.md) up to the **Installation** portion.<br>
 * There is a link to the [releases](https://github.com/smart-underworld/seestar_alp/releases) of the seestar_alp application, which is where you will find the download.<br>
 * **BEFORE** downloading, ensure you understand how your anti-virus application works. Some users have reported their anti-virus application blocking the download.
-* _You can find some troubleshooting steps to bypass your anti-virus here(PLACEHOLDER FOR AV TROUBLESHOOTING WIKI PAGE)_
+* You can find some troubleshooting links to specific anti-viruses at the bottom of this page.
 
 ***
 
@@ -24,7 +24,7 @@
 ***
 
 # Step 4 - Set-up
-* Verify your new extracted folder contains a folder labeled "_internal" and a file labeled "seestar_alp". If you do not see these, it is likely your anti-virus has blocked and removed them. _Refer to the Anti-virus troubleshooting page.(PLEACEHOLDER FOR AV TROUBLESHOOTING PAGE)_<br>
+* Verify your new extracted folder contains a folder labeled "_internal" and a file labeled "seestar_alp". If you do not see these, it is likely your anti-virus has blocked and removed them. Refer to the bottom of this page for anti-virus specific links to help troubleshoot.<br>
 * Double click on the seestar_alp.exe to run for the first time.
 * A terminal screen will pop up. Wait until you see Startup Complete before moving on. **DO NOT CLOSE THIS WINDOW**<br>
 * This terminal window is what runs the application for you so you can access it via a web browser. So just minimize it and don't close it.<br>
@@ -41,5 +41,15 @@
 * Once it's connected to your WiFi, you may get disconnected from the Seestar in the app. Make sure your phone/tablet is on the same network you just connected your Seestar to and it will automatically connect to your Seestar.<br>
 * You can refer to the guide from ZWO for image references [here.](https://h5.seestar.com/course/4664)
 
+***
+
 # Step 6 - Start Using SSC!
 * To get familiar with SCC and all of its functions, proceed to the [Basic User Guide](https://github.com/smart-underworld/seestar_alp/wiki/SSC-Basic-User-Guide).
+
+***
+
+# Anti-virus Troubleshooting
+### The links below are from the official support pages of the anti-virus listed that will instruct you how to add exclusions.
+* [Windows Security](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26)
+* [Norton](https://support.norton.com/sp/en/us/home/current/solutions/v3672136)
+* [AVG](https://support.avg.com/SupportArticleView?l=en&urlName=avg-antivirus-scan-exclusions&q=exclusion&supportType=home)
