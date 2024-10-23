@@ -2,7 +2,7 @@
 
 ## Preparation
 
-With your config.toml file, set you lat and long to be where you will set up your tripod. 
+With your config.toml file, set your lat and long to be where you will set up your tripod. 
 
 You will orient your Seestar with your EQ wedge as best you can (does not have to be perfect).
 
