@@ -53,3 +53,6 @@
 * [Windows Security](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26)
 * [Norton](https://support.norton.com/sp/en/us/home/current/solutions/v3672136)
 * [AVG](https://support.avg.com/SupportArticleView?l=en&urlName=avg-antivirus-scan-exclusions&q=exclusion&supportType=home)
+* [McAfee](https://www.mcafee.com/support/s/article/000001661?language=en_US&msockid=20e9d819ee466a653ec9ccb2ef116b36)
+* [Bitdefender](https://www.bitdefender.com/consumer/support/answer/2393/#:~:text=Follow%20the%20steps%20below%20to%20add%20an%20exception,switch%20next%20to%20Advanced%20Threat%20Defense.%20More%20items)
+* [Avira](https://www.avira.com/en/blog/exceptions-avira-antivirus-3-steps#:~:text=Select%20PC%20Protection%20%3E%20Real-Time%20Protection%20%3E%20Exceptions.,the%20changes.%20The%20configuration%20menu%20will%20be%20closed.)
