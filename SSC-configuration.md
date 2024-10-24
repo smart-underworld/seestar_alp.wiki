@@ -110,7 +110,7 @@ How many pixels the Seestar moves when dithering.
 **Dither frequency**  
 How often dithering will happen e.g. 10 will mean a dither movement after 10 frames. The default setting when the Seestar boots is 5.
  
-**_TIP:_** _Increasing the dither frequency will generally result in more useful frames being stacked_ 
+**_TIP:_** _Increasing this number will generally result in more useful frames being stacked because the scope will take more subs before dithering_ 
 
 **Dew\_heater\_power**  
 When the anti-dew heater is turned on this settings controls the power of the heater on a 0 to 100 scale.
