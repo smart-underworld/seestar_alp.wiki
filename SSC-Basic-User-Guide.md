@@ -66,6 +66,10 @@ From the lower part select the items you want, configure them then submit to the
 When ready click Start to begin the schedule.  
 ![image](https://github.com/user-attachments/assets/673075fc-354b-4af1-b649-fb037e13a51e)
 
+By combining the various elements a whole night of imaging can be scheduled e.g.  
+![image](https://github.com/user-attachments/assets/19085632-c8bf-45ac-8626-5b1c52a5b37f)
+
+
 ## SETTINGS
 Displays and controls many options of the Seestar - some will be familiar from the Seestar App but SSc allows you to control others which are not in the App.  
 ![image](https://github.com/user-attachments/assets/d8bf7c5d-2705-4897-bbe8-06f3ac65a467)
