@@ -108,7 +108,7 @@ The duration (in msec) of each Seestar image exposure i.e. 10000 = 10 sec exposu
 How many pixels the Seestar moves when dithering.
 
 **Dither frequency**  
-How often dithering will happen e.g. 10 will mean a dither movement after 10 frames. 
+How often dithering will happen e.g. 10 will mean a dither movement after 10 frames. The default setting when the Seestar boots is 5.
  
 **_TIP:_** _Increasing the dither frequency will generally result in more useful frames being stacked_ 
 
