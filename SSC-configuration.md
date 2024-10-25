@@ -51,6 +51,8 @@ This controls the appearance and function of the SSC webpages.
 **UI port**  
 The port which the webserver will listen, defaulted to 5432. This port must match what you put at the end of the URL to access the webpages
 
+NOTE: Some users who also run with PostgreSQL report it also uses this port. A workaround is to change this config setting to another port (like 5430) and adjust the url in your browser accordingly, when accessing SSC
+
 **UI theme**  
 Light or Dark theme. Can be overridden using the switch at the top of each webpage
 
