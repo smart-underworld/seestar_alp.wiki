@@ -16,3 +16,5 @@ To use it,
 
 _Note: At present (V2.2.2) this command can only be issued via the Bruno method. In a future release it will be added to the SSC commands webpage._
 
+For further reading [Magnetic Declination Wiki](https://en.wikipedia.org/wiki/Magnetic_declination)
+![image](https://github.com/user-attachments/assets/8cd2b939-8cb3-4867-bdf0-b40b322cb317)
