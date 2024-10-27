@@ -14,3 +14,5 @@ To use it,
    1. it will use your current site location determine the proper offset value and apply it to your compass calibration.
    1. no need to run this command until you redo your compass calibration again
 
+_Note: At present (V2.2.2) this command can only be issued via the Bruno method. In a future release it will be added to the SSC commands webpage._
+
