@@ -35,5 +35,25 @@ On a Pi seestar_alp is usally updated simply by running the update.sh script in 
 `git pull`  
 `./raspberry_pi/update.sh --force`  
 
+# How to control where the Seestar points on startup  
 
+when the Seestar startup sequence is run from the commands window there are two settings in the configuration which control where the S50 will point before it starts its alignment routine. These are set in the SSC configuration see [SSC configuration](https://github.com/smart-underworld/seestar_alp/wiki/SSC-configuration)
+
+**Scope\_aim\_lat & Scope\_aim\_lon**  
+These are NOT related to your geographical position, instead they determine where the Seestar arm will be pointed after the startup sequence command is issued.  
+For an **Alt/Az mounted** Seestar scope\_aim\_lat will be the altitude above the horizon and scope\_aim\_lon will be how many degrees (couter-clockwise) it will rotate relative to the starting position.  
+For an **EQ mounted** Seestar the coordinates refer to the Celestial Equator
+
+Note: scope_aim_lon of 180 will face the scope to the reverse of where it is set when turned on.  
+scope_aim_lat of -90 is the arm closed position
+scope_aim_lat of 0 is the horizon which is the plane of the bottom of the seestar.   
+Maximum scope_aim_lat is +80 as the scope cannot point straight up in Alt/Az mode.  
+
+# Using seestar_alp with new S50 Firmware v3.31 and later  
+
+The v3.31 firmware (which added the Mosaic/Framing feature) also introduces the concept of Controller and Guest access to the S50.
+
+Unlike earlier firmware there can only be a single device sending commands to the S50.  However, multiple Guest devices can see the image as the Seestar does an enhancement stack.
+
+If you are using seestar_alp to control the Seestar then you must NOT use the Seestar App before seestar_alp has become the controlling device after you boot the Seestar.
 
