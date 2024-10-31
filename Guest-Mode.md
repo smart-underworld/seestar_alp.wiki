@@ -12,15 +12,16 @@ To get the SeeStar app to release control, go to:
 
 Advanced Settings -> Guest Mode -> Release Control
 
-<img src="https://github.com/user-attachments/assets/1dd62654-6843-4e81-ae50-8f5a8acac93c" width="20%" />
+<img alt="SeeStar Release control" src="https://github.com/user-attachments/assets/1dd62654-6843-4e81-ae50-8f5a8acac93c" width="20%" />
 
 # Claiming / Releasing control with SSC
 
 SSC will claim control if launched first if no client has grabbed control.
 
-To explicitly claim, or release control - this can be done in the SSC's command page, under Startup commands.
+To explicitly claim, or release control - this can be done in the SSC's command page, under Startup/Shutdown commands.
 
-Note that you must release control from whatever client has it before you can claim control from SSC.
+<img width="281" alt="SSC Release control" src="https://github.com/user-attachments/assets/19de95a3-5cee-4318-8afe-18b448adab41">
 
-TODO: Get screenshot
+*Note* that you must release control from whatever client has it before you can claim control from SSC.
+
 
