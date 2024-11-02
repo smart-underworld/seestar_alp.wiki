@@ -16,6 +16,10 @@ Entering a variable star name here will search the VSX database and return the R
 
 These search options are all calculated locallay although the comet data file will need to be downloaded at least once while online before use.
 
+## Local Deepsky Database
+
+This search option has a limited number of deepsky objects (almost 14,000) in a database including Messier, NGC and IC objects. The database may be updated with more objects in the future if we find good sources of data.  This database is primarily aimed at people who are away from a reliable internet connection when imaging. Coordinates are returned in J2000 epoch.
+
 ## Planets
 
 The planetary search includes Mercury, Venus, The Moon, Mars, Jupiter, Saturn, Uranus, Neptune and Pluto.  The Sun is not included at this time due to safety checks needing to be added to prevent damage to the Seestar not existing at this point. Coordinates are returned in J2000 epoch.
