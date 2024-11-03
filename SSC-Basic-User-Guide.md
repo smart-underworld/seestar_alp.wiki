@@ -1,11 +1,12 @@
-# Work In Progress
+**_Work In Progress_**
+
 *Based on Version: v2.2.2 (2024-10-23)*
 
 **Note**: SSC is rapidly developing, so screenshots here may not exactly match later versions.
 
 This Wiki page provides a brief overview of each SSC webpage with typical screenshots. It is intended as an introductory guide for those who may not yet have SSC running, rather than a comprehensive feature listing.
 
-## Menu Bar  
+# Menu Bar  
 
 The menu bar appears on all SSC pages. The dropdown on the right-hand side shows each of the Seestars you have configured. Selecting a Seestar here will make the current page apply to that specific Seestar. At the bottom of the list is "SeeStar Federation," which applies the page to all connected Seestars.
 
@@ -15,13 +16,13 @@ At the bottom of every page, SSC version information is displayed.
 
 ![Version info screenshot](https://github.com/user-attachments/assets/8a2d3861-aed7-4e9a-8d3e-0c53ab56c4de)
 
-## Home
+# Home
 
 The Home page shows basic information about which Seestars are connected. If none are connected, it will display "SSC is in offline mode."
 
 ![Home page screenshot](https://github.com/user-attachments/assets/fec3ee82-76b4-44b8-a3bf-b302aa543aec)
 
-## Commands
+# Commands
 
 The top section shows the status of key activities for each Seestar, e.g., AutoFocus, Stacking, FilterWheel, etc. A green background indicates a normal state, while a red background indicates an error.
 
@@ -33,23 +34,23 @@ The Output box shows the status or information returned from the scope, which va
 
 ![Commands lower section screenshot](https://github.com/user-attachments/assets/eea146eb-38e8-40a5-9b73-7b13853c97da)
 
-## GOTO
+# GOTO
 
 This page sends the Seestar to a specified object. You can search by object name (requires internet connection) or select coordinates from the Clipboard, Stellarium, or an existing Seestar FITS file.
 
 ![GOTO page screenshot](https://github.com/user-attachments/assets/b53063ef-3691-47bc-bbdd-b58b6ebee781)
 
-## Image
+# Image
 
 The first section mirrors the GOTO page, while the second section adds exposure settings for imaging. Additional options include Gain, Filter, and autofocus settings.
 
 ![Image page screenshot](https://github.com/user-attachments/assets/0a6a2077-d0cb-4103-b07c-7872dde21e55)
 
-## Live
+# Live
 
 The Live view page is an experimental feature and will be documented upon general release.
 
-## Mosaic
+# Mosaic
 
 Similar to the GOTO and Imaging pages, but also allows specifying the number of mosaic panels in RA and Dec to create a mosaic using additional software. Mosaic works best on EQ-mounted scopes; for Alt/Az, results vary due to field rotation. Generally, select at least 40% panel overlap to avoid gaps.
 
@@ -57,7 +58,7 @@ Similar to the GOTO and Imaging pages, but also allows specifying the number of 
 
 ![Mosaic page screenshot](https://github.com/user-attachments/assets/2a259964-c5ea-4a23-8120-e24763f4f73d)
 
-## Planning
+# Planning
 
 A feature-rich page for planning observing sessions, requiring internet access for most features.
 
@@ -74,7 +75,7 @@ A feature-rich page for planning observing sessions, requiring internet access f
 
 ![Forecast screenshot](https://github.com/user-attachments/assets/14e759e4-e1f4-43ab-8462-cb00745e11a9)
 
-## Schedule
+# Schedule
 
 The Schedule page is the core of SSC's automated observing. Here, users can combine activities for a whole night of observations. The top part shows scheduled activities (future updates may allow schedule editing). Import/export options are available.
 
@@ -92,23 +93,23 @@ Click **Start** to begin the schedule.
 
 ![Schedule page screenshot](https://github.com/user-attachments/assets/673075fc-354b-4af1-b649-fb037e13a51e)
 
-## Settings
+# Settings
 
 Controls various Seestar options. Some settings may be familiar from the Seestar App, while SSC offers additional controls.
 
 ![Settings page screenshot](https://github.com/user-attachments/assets/d8bf7c5d-2705-4897-bbe8-06f3ac65a467)
 
-## SSC Config
+# SSC Config
 
 Configure SSC settings here. For more details, see the [SSC configuration wiki page](https://github.com/smart-underworld/seestar_alp/wiki/SSC-configuration).
 
-## Stats
+# Stats
 
 Displays various statistics about the selected Seestar (some information also appears on the Home page).
 
 ![Stats page screenshot](https://github.com/user-attachments/assets/5c8bd6f2-ce87-4091-88e3-33d4e09589ca)
 
-## Support
+# Support
 
 This page helps you gather information for developers when reporting a bug.
 
