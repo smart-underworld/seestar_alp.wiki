@@ -57,3 +57,6 @@ Unlike earlier firmware there can only be a single device sending commands to th
 
 If you are using seestar_alp to control the Seestar then you must NOT use the Seestar App before seestar_alp has become the controlling device after you boot the Seestar.
 
+For detailed information refer to the [Guest Mode wiki](https://github.com/smart-underworld/seestar_alp/wiki/Guest-Mode)  
+
+
