@@ -34,7 +34,7 @@ The Output box shows the status or information returned from the scope, which va
 
 ![Commands lower section screenshot](https://github.com/user-attachments/assets/eea146eb-38e8-40a5-9b73-7b13853c97da)
 
-# GOTO
+# Goto
 
 This page sends the Seestar to a specified object. You can search by object name (requires internet connection) or select coordinates from the Clipboard, Stellarium, or an existing Seestar FITS file.
 
@@ -61,6 +61,7 @@ Similar to the GOTO and Imaging pages, but also allows specifying the number of 
 # Planning
 
 A feature-rich page for planning observing sessions, requiring internet access for most features.
+Note: Planning is an experimental page so you must turn on the Experimental setting in SSC config in order to see this menu option.  
 
 - **AstroMosaic**: Search by object name, view an image of the object, set grid size to plan a mosaic, and send the mosaic to the scheduler.  
   *Tip*: Use the mouse wheel to zoom in and out of the panel display.
