@@ -36,7 +36,7 @@ The Output box shows the status or information returned from the scope, which va
 
 # Goto
 
-This page sends the Seestar to a specified object. You can search by object name (requires internet connection) or select coordinates from the Clipboard, Stellarium, or an existing Seestar FITS file.
+This page sends the Seestar to a specified object. You can search by object name using a number of different databases [(see detailed Search wiki)](https://github.com/smart-underworld/seestar_alp/wiki/Searching-for-targets) or select coordinates from the Clipboard, Stellarium, or an existing Seestar FITS file.
 
 ![GOTO page screenshot](https://github.com/user-attachments/assets/b53063ef-3691-47bc-bbdd-b58b6ebee781)
 
