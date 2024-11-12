@@ -17,8 +17,15 @@ Result:
 
 # Raspi WiFi AP configuration
 
-* configure, test, use fixed MAC for clients ...
+* configure, test, use free 2.4Ghz channel, use fixed MAC for clients ...
 * detect assigned Seestar IP 
+```
+nmcli device wifi hotspot ifname wlan0 con-name hotspot ssid 'raspi_ap' band bg channel 1 password '12345678'
+nmcli connection modify hotspot ipv4.method shared ipv4.addresses 10.42.0.1/24 ipv4.gateway 10.42.0.1
+nmcli connection modify hotspot ipv6.method "disabled"
+nmcli connection up hotspot
+nmcli connection show --active
+```
 
 ```
 [connection]
@@ -49,6 +56,10 @@ method=disabled
 [proxy]
 ```
 
+## Test Raspi Access Point
+* MAC-Adresstyp Phone-MAC (NOT random MAC)
+* ip neigh show
+* arp -a
 
 # seestar_alp configuration
 
