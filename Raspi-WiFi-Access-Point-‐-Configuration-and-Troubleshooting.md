@@ -62,8 +62,13 @@ device_num = 1
 
 
 # Seestar S50 configuration
+* just Station Mode
 
 # Start-up and tests
+* order
+* fixed IP's from fixed MAC's
+* Android network scan (or pi?) 
+* Guest Mode-grab/release control
 
 # Troubleshooting
 
