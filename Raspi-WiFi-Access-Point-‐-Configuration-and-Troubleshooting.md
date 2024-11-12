@@ -12,6 +12,35 @@ The hardware used:
 - an Android device (cell phone or tablet)
 
 # Raspi WiFi AP configuration
+```
+[connection]
+id=hotspot
+uuid=74cc922d-b40d-48e1-8dd7-c661150e7198
+type=wifi
+interface-name=wlan0
+timestamp=1731260646
+
+[wifi]
+band=bg
+channel=8
+mode=ap
+ssid=raspi_ap
+
+[wifi-security]
+key-mgmt=wpa-psk
+psk=12345678
+
+[ipv4]
+address1=10.42.0.1/24,10.42.0.1
+method=shared
+
+[ipv6]
+addr-gen-mode=default
+method=disabled
+
+[proxy]
+```
+
 
 # seestar_alp configuration
 
