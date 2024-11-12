@@ -11,6 +11,10 @@ The hardware used:
 - a Raspberry Pi4 in the standard plastic case, Raspberry Pi OS Lite (64bit) Bookworm
 - an Android device (cell phone or tablet)
 
+Result:
+- you can reach abt. 10-15m distance between each device Seestar <-10-15m-> Raspi <-10-15m-> Tablet, so max. 20 - 30m between outer points
+- you can reach abt. 5V/0.44A power consumption for RasPi4, a small Powerbank is sufficient 
+
 # Raspi WiFi AP configuration
 
 * configure, test, use fixed MAC for clients ...
