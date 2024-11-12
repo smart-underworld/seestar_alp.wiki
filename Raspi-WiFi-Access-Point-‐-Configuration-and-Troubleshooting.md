@@ -81,7 +81,7 @@ The Range section is intended to provide some information/recommendations on ran
 * Seestar own AP is channel 8, so avoid this channel on Raspi 
 * measue WiFi channels with WiFi analyzer App 
 * try out max range (Control device <-> Raspi and RasPi <-> Seestar
-** my experience: 10m - 15m each 
+* my experience: 10m - 15m each 
 * critical path may be between Raspi and Seestar (esp. for schedules with multiple targets) 
 * make a sketch of your setup 
 ### PW
