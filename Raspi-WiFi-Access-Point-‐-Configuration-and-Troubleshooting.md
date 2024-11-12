@@ -30,7 +30,7 @@ timestamp=1731260646
 
 [wifi]
 band=bg
-channel=8
+channel=1
 mode=ap
 ssid=raspi_ap
 
