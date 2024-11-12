@@ -12,6 +12,10 @@ The hardware used:
 - an Android device (cell phone or tablet)
 
 # Raspi WiFi AP configuration
+
+* configure, test, use fixed MAC for clients ...
+* detect assigned Seestar IP 
+
 ```
 [connection]
 id=hotspot
@@ -43,6 +47,19 @@ method=disabled
 
 
 # seestar_alp configuration
+
+* check with ping (or even portscan?) from pi to Seestar
+```
+[[seestars]]
+name = "Seestar1"
+# ip_address should not have to be changed unless you have more than 1 seestar
+ip_address = "10.42.0.192"
+device_num = 1
+# You can specify the following settings to override those found in the seestar_initialization section on a per-device level
+#scope_aim_lat = 60          # start up latitude in degrees -90 to 80 (override default)
+#scope_aim_lon = 20          # start up longitude in degrees 0 to 360 (override default)
+```
+
 
 # Seestar S50 configuration
 
