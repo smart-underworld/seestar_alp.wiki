@@ -17,6 +17,9 @@ Result:
 
 # Raspi WiFi AP configuration
 
+* Prerequisite is a Raspi with installed Raspberry Pi OS Lite (64bit) Bookworm
+* if you want to work as a non-root user, you have to put a **sudo** in front of each command, otherwise just run a **sudo su** once at the beginning
+
 * configure, test, use free 2.4Ghz channel, use fixed MAC for clients ...
 * detect assigned Seestar IP 
 ```
@@ -32,20 +35,24 @@ nmcli con up local_ap
 
 ```
 [connection]
-id=hotspot
-uuid=74cc922d-b40d-48e1-8dd7-c661150e7198
+id=local_ap
+uuid=0da83a8c-bc35-471b-8e35-6f12622cd762
 type=wifi
 interface-name=wlan0
-timestamp=1731260646
+timestamp=1731503667
 
 [wifi]
 band=bg
 channel=1
 mode=ap
+powersave=2
 ssid=raspi_ap
 
 [wifi-security]
+group=ccmp;
 key-mgmt=wpa-psk
+pairwise=ccmp;
+proto=rsn;
 psk=12345678
 
 [ipv4]
@@ -57,7 +64,9 @@ addr-gen-mode=default
 method=disabled
 
 [proxy]
+
 ```
+
 
 ## Test Raspi Access Point
 * MAC-Adresstyp Phone-MAC (NOT random MAC)
