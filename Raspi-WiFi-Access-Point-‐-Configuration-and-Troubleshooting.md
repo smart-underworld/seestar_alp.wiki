@@ -40,8 +40,7 @@ nmcli con mod local_ap wifi.powersave disable
 nmcli con mod local_ap connection.autoconnect yes
 nmcli con up local_ap
 ```
-* configure, test, use free 2.4Ghz channel, use fixed MAC for clients ...
-* detect assigned Seestar IP 
+The configuration is now saved in a file and should look something like this except for the values uuid and timespamp (display e.g. with **cat /etc/NetworkManager/system-connections/local_ap.nmconnection**):
 ```
 [connection]
 id=local_ap
@@ -76,6 +75,8 @@ method=disabled
 
 ```
 
+* configure, test, use free 2.4Ghz channel, use fixed MAC for clients ...
+* detect assigned Seestar IP 
 
 ## Test Raspi Access Point
 * MAC-Adresstyp Phone-MAC (NOT random MAC)
