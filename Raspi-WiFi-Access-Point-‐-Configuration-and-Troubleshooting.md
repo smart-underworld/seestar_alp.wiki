@@ -17,22 +17,31 @@ Result:
 
 # Raspi WiFi AP configuration
 
-* Prerequisite is a Raspi with installed Raspberry Pi OS Lite (64bit) Bookworm
+* Prerequisite is a Raspi with installed Raspberry Pi OS Lite (64bit) Bookworm, and ssh access via Ethernet
 * if you want to work as a non-root user, you have to put a **sudo** in front of each command, otherwise just run a **sudo su** once at the beginning
 
-* configure, test, use free 2.4Ghz channel, use fixed MAC for clients ...
-* detect assigned Seestar IP 
+Execute the commands below. Parameters that you could possibly adapt to your circumstances (but you don't have to) are highlighted once in bold:
+**local_ap** is the Raspi internal name of the configuration
+**raspi_ap** is the WiFi name (SSID) that you see when you search for WiFi networks
+**bg** is the WiFi band, we use 2.4GHz for maximum range
+**1** is the WiFi channel (more on channel selection later)  
+**12345678** is the WiFi password
+**10.42.0.1/24** is the local network/network mask 
+**10.42.0.1** is the default gateway of this network
+
+
 ```
-nmcli device wifi hotspot ifname wlan0 con-name local_ap ssid 'raspi_ap' band bg channel 1
+nmcli device wifi hotspot ifname wlan0 con-name **local_ap** ssid '**raspi_ap**' band **bg** channel **1**
 nmcli con mod local_ap wifi-sec.key-mgmt wpa-psk
-nmcli con mod local_ap wifi-sec.psk "12345678"
-nmcli con mod local_ap ipv4.method shared ipv4.addresses 10.42.0.1/24 ipv4.gateway 10.42.0.1
+nmcli con mod local_ap wifi-sec.psk "**12345678**"
+nmcli con mod local_ap ipv4.method shared ipv4.addresses **10.42.0.1/24** ipv4.gateway **10.42.0.1**
 nmcli con mod local_ap ipv6.method "disabled"
 nmcli con mod local_ap wifi.powersave disable
 nmcli con mod local_ap connection.autoconnect yes
 nmcli con up local_ap
 ```
-
+* configure, test, use free 2.4Ghz channel, use fixed MAC for clients ...
+* detect assigned Seestar IP 
 ```
 [connection]
 id=local_ap
