@@ -123,4 +123,6 @@ The Range section is intended to provide some information/recommendations on ran
 * critical path may be between Raspi and Seestar (esp. for schedules with multiple targets) 
 * make a sketch of your setup 
 ### PW
+https://linux-hardware.org/?id=usb:7392-7822
+
 ### MW
