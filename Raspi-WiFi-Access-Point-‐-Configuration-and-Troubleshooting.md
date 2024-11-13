@@ -20,11 +20,14 @@ Result:
 * configure, test, use free 2.4Ghz channel, use fixed MAC for clients ...
 * detect assigned Seestar IP 
 ```
-nmcli device wifi hotspot ifname wlan0 con-name hotspot ssid 'raspi_ap' band bg channel 1 password '12345678'
-nmcli connection modify hotspot ipv4.method shared ipv4.addresses 10.42.0.1/24 ipv4.gateway 10.42.0.1
-nmcli connection modify hotspot ipv6.method "disabled"
-nmcli connection up hotspot
-nmcli connection show --active
+nmcli device wifi hotspot ifname wlan0 con-name local_ap ssid 'raspi_ap' band bg channel 1
+nmcli con mod local_ap wifi-sec.key-mgmt wpa-psk
+nmcli con mod local_ap wifi-sec.psk "12345678"
+nmcli con mod local_ap ipv4.method shared ipv4.addresses 10.42.0.1/24 ipv4.gateway 10.42.0.1
+nmcli con mod local_ap ipv6.method "disabled"
+nmcli con mod local_ap wifi.powersave disable
+nmcli con mod local_ap connection.autoconnect yes
+nmcli con up local_ap
 ```
 
 ```
