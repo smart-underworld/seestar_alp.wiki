@@ -21,13 +21,13 @@ Result:
 * if you want to work as a non-root user, you have to put a **sudo** in front of each command, otherwise just run a **sudo su** once at the beginning
 
 Execute the commands below. Parameters that you could possibly adapt to your circumstances (but you don't have to) are highlighted once in bold:
-**local_ap** is the Raspi internal name of the configuration
-**raspi_ap** is the WiFi name (SSID) that you see when you search for WiFi networks
-**bg** is the WiFi band, we use 2.4GHz for maximum range
-**1** is the WiFi channel (more on channel selection later)  
-**12345678** is the WiFi password
-**10.42.0.1/24** is the local network/network mask 
-**10.42.0.1** is the default gateway of this network
+* **local_ap** is the Raspi internal name of the configuration
+* **raspi_ap** is the WiFi name (SSID) that you see when you search for WiFi networks
+* **bg** is the WiFi band, we use 2.4GHz for maximum range
+* **1** is the WiFi channel (more on channel selection later)  
+* **12345678** is the WiFi password
+* **10.42.0.1/24** is the local network/network mask 
+* **10.42.0.1** is the default gateway of this network
 
 
 ```
