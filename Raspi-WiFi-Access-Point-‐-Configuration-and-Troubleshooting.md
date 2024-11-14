@@ -84,10 +84,19 @@ You can also check on the Raspi, try the commands **ip neigh show** or **arp -a*
 
 Now you can configure your Seestar to access the Raspi Access Point. To do this, first switch on the Raspi, connect with your cell phone or tablet to the Seestar's internal access point via WiFi and start the Seestar app. Now configure the Seestar's access to the Raspi access point under WiFi -> Station Mode. Just as you would for access to a home network, select the WiFi (**raspi_ap** e.g.) and enter the password (**12345678** e.g.).   
 
+The configuration can now be tested:
+* switch on the Seestar and wait until it has started completely
+* switch on the Raspi, for the test it is best to log in via Ethernet/SSH
+* do not connect any other device to the Raspi access point at the moment
+* check whether the Seestar has connected to the Raspi access point via WiFi:
+Try the commands **ip neigh show** or **arp -a**, you should see a device with e.g. **10.42.0.192** on wlan0
+
+?? check with ping (or even portscan?) from pi to Seestar, find a command to see if IP is really a Seestar ??
 
 # seestar_alp configuration
 
-* check with ping (or even portscan?) from pi to Seestar
+In an existing seestar_alp installation, only the IP address of the Seestar determined in the previous section needs to be entered in section [[seestars] of config file **~/seestar_alp/device/config.toml**, like in example below:
+
 ```
 [[seestars]]
 name = "Seestar1"
