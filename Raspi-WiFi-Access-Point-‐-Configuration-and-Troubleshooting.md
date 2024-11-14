@@ -40,7 +40,7 @@ nmcli con mod local_ap wifi.powersave disable
 nmcli con mod local_ap connection.autoconnect yes
 nmcli con up local_ap
 ```
-The configuration is now saved in a file and should look something like this except for the values uuid and timespamp (display e.g. with **cat /etc/NetworkManager/system-connections/local_ap.nmconnection**):
+The configuration is now saved in a file and should look something like this, except for the values uuid and timespamp (display with **cat /etc/NetworkManager/system-connections/local_ap.nmconnection**):
 ```
 [connection]
 id=local_ap
