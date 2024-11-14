@@ -76,7 +76,7 @@ method=disabled
 ```
 ## Test Raspi Access Point
 
-Now you can test the Raspi WiFi Access Point. Use a device that you would also like to use to access seestar_alp web page(cell phone, tablet, laptop, etc.) and connect to the Raspi WiFi. Select the network (SSID) and enter the password (**raspi_ap** and **1234567** if you have not changed the configuration above). In the properties of this connection (on the cell phone or whatever you are using) you should now see an IP address from the configured network and also the address of the gateway, e.g. **10.42.0.135** and **10.42.0.1** . If it is possible on the device, configure the MAC address type as device mac (or similar as a selection) and not as random mac, as is often the default value.  
+Now you can test the Raspi WiFi Access Point. Use a device that you would also like to use to access seestar_alp web page(cell phone, tablet, laptop, etc.) and connect to the Raspi WiFi. Select the network (SSID) and enter the password (**raspi_ap** and **12345678** if you have not changed the configuration above). In the properties of this connection (on the cell phone or whatever you are using) you should now see an IP address from the configured network and also the address of the gateway, e.g. **10.42.0.135** and **10.42.0.1** . If it is possible on the device, configure the MAC address type as device mac (or similar as a selection) and not as random mac, as is often the default value.  
 
 You can also check on the Raspi, try the commands **ip neigh show** or **arp -a**, you should see a device with e.g. **10.42.0.135** on wlan0.
 
