@@ -89,10 +89,8 @@ The configuration can now be tested:
 * switch on the Raspi, for the test it is best to log in via Ethernet/SSH
 * do not connect any other device to the Raspi access point at the moment
 * check whether the Seestar has connected to the Raspi access point
+
 On Raspi: Try the commands **ip neigh show** or **arp -a**, you should see a device with e.g. **10.42.0.192** on wlan0 
-On you cell phone/tablet: 
-
-
 
 # seestar_alp configuration
 
@@ -113,10 +111,18 @@ device_num = 1
 
 
 # Final Start-up and tests
-* order
-* fixed IP's from fixed MAC's
-* Android network scan (or pi?) 
-* Guest Mode-grab/release control
+
+* place all devices not too far from each other to rule out WiFi range problems for the time being
+* switch on the Seestar and wait until it has started completely
+* switch on the Raspi
+* connect to Raspi Access Point with your cell phone or tablet etc.
+* use a web browser (Chrome ..) and open seestar_alp website, it's http://10.42.0.135:5432 in our example (see above how to find out IP address)
+
+Now you should see the website of Seestar_alp, and also a successful connection to Seestar.
+
+You should also be able to open Seestar App and see your Seestar connected. If seestar_alp ist connected, you are in guest mode, and you should see your Raspi device displayed as controller.
+
+Final WiFi range tests you ... 
 
 # Troubleshooting
 
