@@ -122,7 +122,6 @@ Now you should see the website of Seestar_alp, and also a successful connection 
 
 You should also be able to open Seestar App and see your Seestar connected. If seestar_alp ist connected, you are in guest mode, and you should see your Raspi device displayed as controller.
 
-Final WiFi range tests you ... 
 
 # Troubleshooting
 
