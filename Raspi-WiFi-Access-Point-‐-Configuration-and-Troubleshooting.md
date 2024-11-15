@@ -88,10 +88,11 @@ The configuration can now be tested:
 * switch on the Seestar and wait until it has started completely
 * switch on the Raspi, for the test it is best to log in via Ethernet/SSH
 * do not connect any other device to the Raspi access point at the moment
-* check whether the Seestar has connected to the Raspi access point via WiFi:
-Try the commands **ip neigh show** or **arp -a**, you should see a device with e.g. **10.42.0.192** on wlan0
+* check whether the Seestar has connected to the Raspi access point
+On Raspi: Try the commands **ip neigh show** or **arp -a**, you should see a device with e.g. **10.42.0.192** on wlan0 
+On you cell phone/tablet: 
 
-?? check with ping (or even portscan?) from pi to Seestar, find a command to see if IP is really a Seestar ??
+
 
 # seestar_alp configuration
 
