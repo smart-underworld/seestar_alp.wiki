@@ -122,6 +122,8 @@ Now you should see the website of Seestar_alp, and also a successful connection 
 
 You should also be able to open Seestar App and see your Seestar connected. If seestar_alp ist connected, you are in guest mode, and you should see your Raspi device displayed as controller.
 
+Now you can do some WiFi channel and distance tests, ideally at a location where you want to use the Seestar later. The installation of a WiFi scan app (e.g. WiFi Analyzer for Android) is ideal for these tests:
+* determine on which WiFi channel the Seestar's access point is operating (at 2.4 GHz). This is normally channel 8. Do not use this channel in the above-mentioned configuration of the Raspi access point, but a channel that is as far away from it as possible, e.g. channel 1
 
 # Troubleshooting
 
