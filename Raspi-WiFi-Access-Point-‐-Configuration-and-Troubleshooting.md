@@ -127,6 +127,7 @@ Now you can do some WiFi channel and distance tests, ideally at a location where
 * Check the Scan app to see if other WiFi devices are active in the area. Try to find a free spot for the Raspi channel as far as possible.
 * Test the maximum distance at which the Seestar can still successfully connect to the Raspi access point. The WiFi antenna of the Raspi4 is located near the SD card.
 * Test the maximum distance at which your control device (cell phone, tablet) can still successfully connect to the Raspi access point. 
+
 Now you have an idea of how the arrangement of the 3 devices could look, e.g. Seestar <-10 meters-> Raspi AP <-10 meters-> cell phone. The most important thing is of course a secure connection from the Seestar to the Raspi AP, the cell phone is no longer needed after the start of an image session/schedule, you can also start everything and then only check from time to time whether everything is still running.
 
 # Troubleshooting
