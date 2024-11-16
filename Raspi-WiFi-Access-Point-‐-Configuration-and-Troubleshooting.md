@@ -123,7 +123,11 @@ Now you should see the website of Seestar_alp, and also a successful connection 
 You should also be able to open Seestar App and see your Seestar connected. If seestar_alp ist connected, you are in guest mode, and you should see your Raspi device displayed as controller.
 
 Now you can do some WiFi channel and distance tests, ideally at a location where you want to use the Seestar later. The installation of a WiFi scan app (e.g. WiFi Analyzer for Android) is ideal for these tests:
-* determine on which WiFi channel the Seestar's access point is operating (at 2.4 GHz). This is normally channel 8. Do not use this channel in the above-mentioned configuration of the Raspi access point, but a channel that is as far away from it as possible, e.g. channel 1
+* Determine on which WiFi channel the Seestar's access point is operating (at 2.4 GHz). This is normally channel 8. Do not use this channel in the above-mentioned configuration of the Raspi access point, but a channel that is as far away from it as possible, e.g. channel 1
+* Check the Scan app to see if other WiFi devices are active in the area. Try to find a free spot for the Raspi channel as far as possible.
+* Test the maximum distance at which the Seestar can still successfully connect to the Raspi access point. The WiFi antenna of the Raspi4 is located near the SD card.
+* Test the maximum distance at which your control device (cell phone, tablet) can still successfully connect to the Raspi access point. 
+Now you have an idea of how the arrangement of the 3 devices could look, e.g. Seestar <-10 meters-> Raspi AP <-10 meters-> cell phone. The most important thing is of course a secure connection from the Seestar to the Raspi AP, the cell phone is no longer needed after the start of an image session/schedule, you can also start everything and then only check from time to time whether everything is still running.
 
 # Troubleshooting
 
