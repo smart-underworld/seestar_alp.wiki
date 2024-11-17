@@ -144,7 +144,7 @@ Test the Raspi AP separately, without Seestar and without seestar_alp the regist
 
 ## WiFi range problems
 
-We use devices with small internal WiFi antennas here, it is completely normal that the range is then also very limited. The best thing to do first is to make a simple drawing with the arrangement and distances of the devices as you want to use them. If you have tested the maximum usable distances individually as indicated above, you can then estimate what additional measures may be necessary if these are not sufficient. As a simple empirical value, you can assume a maximum distance of 10-20 m between the individual components in the configuration described so far (the ?? in the drawing in the Preface section). Of course, it is always assumed that the Raspi is installed in a plastic housing as recommended.
+We use devices with small internal WiFi antennas here, it is completely normal that the range is then also very limited. The best thing to do first is to make a simple drawing with the arrangement and distances of the devices as you want to use them. If you have tested the maximum usable distances individually as indicated above, you can then estimate what additional measures may be necessary if these are not sufficient. As a simple empirical value, you can assume a maximum distance of 10-15 m between the individual components in the configuration described so far (the ?? in the drawing in the Preface section). Of course, it is always assumed that the Raspi is installed in a plastic housing as recommended.
 
 ### Wireless-only solutions
 
