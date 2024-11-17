@@ -157,6 +157,6 @@ You can ask chatgpt:
 or (better..) check which chipsets the kernel supports, e.g. here:
 https://linux-hardware.org/?id=usb:7392-7822
 
-I the configuration of the Raspi AP, use the WiFi name of the installed SUB stick instead of wifi0.
+In the configuration of the Raspi AP, use the WiFi name of the installed SUB stick instead of wifi0.
 
 ### Mixed wireless and wired
