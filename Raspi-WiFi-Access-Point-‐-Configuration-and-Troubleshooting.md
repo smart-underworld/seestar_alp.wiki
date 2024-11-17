@@ -154,7 +154,9 @@ One solution would therefore be to use a WiFi USB stick on the Raspi, with a rub
 You can ask chatgpt:
 [chatgpt](https://chatgpt.com/share/6739cdf2-f690-8001-b4fb-79947f143a3e)
 
-or look here:
+or (better..) check which chipsets the kernel supports, e.g. here:
 https://linux-hardware.org/?id=usb:7392-7822
+
+I the configuration of the Raspi AP, use the WiFi name of the installed SUB stick instead of wifi0.
 
 ### Mixed wireless and wired
