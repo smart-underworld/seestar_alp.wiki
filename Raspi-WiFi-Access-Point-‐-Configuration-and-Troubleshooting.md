@@ -162,4 +162,4 @@ In the configuration of the Raspi AP, use the WiFi name of the installed SUB sti
 
 **Another** solution would be to use an external WiFi repeater/range extender. 
 
-**Furthermore**, it is of course always possible to bridge part of the required distances using a wire solution. In addition to Ethernet, you can also use Powerline or Ghn adapters (with which you can then use any type of cable). 
+**Furthermore**, it is of course always possible to bridge part of the required distances using a wire solution. In addition to Ethernet, you can also use Powerline|G.hn adapters.
