@@ -149,7 +149,8 @@ We use devices with small internal WiFi antennas here, it is completely normal t
 ### Wireless-only solutions
 
 We can't change anything on the Seestar, and certainly not on the control device (cell phone...) either.
-One solution would therefore be to use a WiFi USB stick on the Raspi, with a rubber duck antenna. It is best to find out beforehand which devices are supported by the Linux used (Raspi OS Bookworm i.e. Debian 12). 
+
+**One** solution would therefore be to use a WiFi USB stick on the Raspi, with a rubber duck antenna. It is best to find out beforehand which devices are supported by the Linux used (Raspi OS Bookworm i.e. Debian 12). 
 
 You can ask chatgpt:
 [chatgpt](https://chatgpt.com/share/6739cdf2-f690-8001-b4fb-79947f143a3e)
@@ -158,5 +159,7 @@ or (better..) check which chipsets the kernel supports, e.g. here:
 https://linux-hardware.org/?id=usb:7392-7822
 
 In the configuration of the Raspi AP, use the WiFi name of the installed SUB stick instead of wifi0.
+
+**Another** solution would be to use an external WiFi repeater/range extender. 
 
 ### Mixed wireless and wired
