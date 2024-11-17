@@ -5,12 +5,13 @@
 
 To operate a ZWO Seestar with a seestar_alp installation on a Raspi, you generally need 3 devices: The Seestar, a Raspi, and a control device (cell phone, tablet, ...). All 3 must be in a common network and be able to reach each other. The easiest way to achieve this, especially if you are somewhere in nature, maybe just on foot with a backpack, is to use the Raspi as a WiFi access point for the Seestar and the operating device. Exactly this configuration describes this WiKi.
 
+
 ![img1](https://github.com/Aquarius58/Aquarius58/blob/main/WiKi-images/RaspiAP_img1.png)
 
 The hardware used:
 - a Seestar S50
 - a Raspberry Pi4 in the standard plastic case, Raspberry Pi OS Lite (64bit) Bookworm
-- an Android device (cell phone or tablet)
+- a control device (cell phone or tablet)
 
 Result:
 - you can reach abt. 10-15m distance between each device: Seestar <-10-15m-> Raspi <-10-15m-> Tablet, so max. 20 - 30m between outer points
@@ -24,7 +25,7 @@ Result:
 Execute the commands below. Parameters that you could possibly adapt to your circumstances (but you don't have to) are:
 * **local_ap** is the Raspi internal name of the configuration
 * **raspi_ap** is the WiFi name (SSID) that you see when you search for WiFi networks
-* **bg** is the WiFi band, we use 2.4GHz for maximum range
+* **bg** is the WiFi band, use 2.4GHz for maximum range
 * **1** is the WiFi channel (more on channel selection later)  
 * **12345678** is the WiFi password
 * **10.42.0.1/24** is the local network/network mask 
@@ -41,7 +42,7 @@ nmcli con mod local_ap wifi.powersave disable
 nmcli con mod local_ap connection.autoconnect yes
 nmcli con up local_ap
 ```
-The configuration is now saved in a file and should look something like this, except for the values uuid and timespamp (display with **cat /etc/NetworkManager/system-connections/local_ap.nmconnection**):
+The configuration is now saved in a file and should look something like this, except for the values uuid and timestamp (display with **cat /etc/NetworkManager/system-connections/local_ap.nmconnection**):
 ```
 [connection]
 id=local_ap
@@ -77,7 +78,7 @@ method=disabled
 ```
 ## Test Raspi Access Point
 
-Now you can test the Raspi WiFi Access Point. Use a device that you would also like to use to access seestar_alp web page(cell phone, tablet, laptop, etc.) and connect to the Raspi WiFi. Select the network (SSID) and enter the password (**raspi_ap** and **12345678** if you have not changed the configuration above). In the properties of this connection (on the cell phone or whatever you are using) you should now see an IP address from the configured network and also the address of the gateway, e.g. **10.42.0.135** and **10.42.0.1** . If it is possible on the device, configure the MAC address type as device mac (or similar as a selection) and not as random mac, as is often the default value.  
+Now you can test the Raspi WiFi Access Point. Use a device that you would also like to use to access seestar_alp web page(cell phone, tablet, laptop, etc.) and connect to the Raspi WiFi. Select the network (SSID) and enter the password (**raspi_ap** and **12345678** if you have not changed the configuration above). In the properties of this connection (on the cell phone or whatever you are using) you should now see an IP address from the configured network and also the address of the gateway, e.g. **10.42.0.135** and **10.42.0.1** . If it is possible on the device, configure the MAC address type as device mac (or similar) and not as random mac, as is often the default value.  
 
 You can also check on the Raspi, try the commands **ip neigh show** or **arp -a**, you should see a device with e.g. **10.42.0.135** on wlan0.
 
@@ -117,19 +118,19 @@ device_num = 1
 * switch on the Seestar and wait until it has started completely
 * switch on the Raspi
 * connect to Raspi Access Point with your cell phone or tablet etc.
-* use a web browser (Chrome ..) and open seestar_alp website, it's http://10.42.0.135:5432 in our example (see above how to find out IP address)
+* use a web browser and open seestar_alp website, it's http://10.42.0.135:5432 in our example (see above how to find out IP address)
 
 Now you should see the website of Seestar_alp, and also a successful connection to Seestar.
 
-You should also be able to open Seestar App and see your Seestar connected. If seestar_alp ist connected, you are in guest mode, and you should see your Raspi device displayed as controller.
+You should also be able to open Seestar App and see your Seestar connected. If seestar_alp ist connected to Seestar, you are in guest mode, and you should see your Raspi device displayed as controller.
 
 Now you can do some WiFi channel and distance tests, ideally at a location where you want to use the Seestar later. The installation of a WiFi scan app (e.g. WiFi Analyzer for Android) is ideal for these tests:
 * Determine on which WiFi channel the Seestar's access point is operating (at 2.4 GHz). This is normally channel 8. Do not use this channel in the above-mentioned configuration of the Raspi access point, but a channel that is as far away from it as possible, e.g. channel 1
 * Check the Scan app to see if other WiFi devices are active in the area. Try to find a free spot for the Raspi channel as far as possible.
-* Test the maximum distance at which the Seestar can still successfully connect to the Raspi access point. The WiFi antenna of the Raspi4 is located near the SD card.
+* Test the maximum distance at which the Seestar can still successfully connect to the Raspi access point. The WiFi antenna of the Raspi4 is located near the SD card. Please note that the Seestar including its internal WiFi antenna rotates during operation/goto. This means that the orientation with the worst connection to the access point should be assumed as the maximum distance for a secure connection at all times.  
 * Test the maximum distance at which your control device (cell phone, tablet) can still successfully connect to the Raspi access point. 
 
-Now you have an idea of how the arrangement of the 3 devices could look, e.g. Seestar <-10 meters-> Raspi AP <-10 meters-> cell phone. The most important thing is of course a secure connection from the Seestar to the Raspi AP, the cell phone is no longer needed after the start of an image session/schedule, you can also start everything and then only check from time to time whether everything is still running.
+Now you have an idea of how the arrangement of the 3 devices could look, e.g. Seestar <10 meters-> Raspi AP <10 meters-> cell phone. The most important thing is of course a secure connection from the Seestar to the Raspi AP, the cell phone is no longer needed after the start of an image session/schedule, you can also start everything and then only check from time to time whether everything is still running.
 
 # Troubleshooting
 
@@ -145,6 +146,7 @@ Test the Raspi AP separately, without Seestar and without seestar_alp the regist
 ## WiFi range problems
 
 We use devices with small internal WiFi antennas here, it is completely normal that the range is then also very limited. The best thing to do first is to make a simple drawing with the arrangement and distances of the devices as you want to use them. If you have tested the maximum usable distances individually as indicated above, you can then estimate what additional measures may be necessary if these are not sufficient. As a simple empirical value, you can assume a maximum distance of 10-15 m between the individual components in the configuration described so far (the ?? in the drawing in the Preface section). Of course, it is always assumed that the Raspi is installed in a plastic housing as recommended.
+It is also best to disable Bluetooth in general on the Raspi.
 
 ### Possible solutions
 
@@ -158,7 +160,7 @@ You can ask chatgpt:
 or (better..) check which chipsets the kernel supports, e.g. here:
 https://linux-hardware.org/?id=usb:7392-7822
 
-In the configuration of the Raspi AP, use the WiFi name of the installed SUB stick instead of wifi0.
+In the configuration of the Raspi AP, use the WiFi name of the installed UAB stick instead of wifi0.
 
 **Another** solution would be to use an external WiFi repeater/range extender. 
 
