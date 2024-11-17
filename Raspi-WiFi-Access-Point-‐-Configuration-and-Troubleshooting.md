@@ -137,10 +137,15 @@ The general configuration section is intended to describe problems that occur wh
 The Range section is intended to provide some information/recommendations on range problems, but is generally not the subject of this WiKi.
 
 ## General configuration problems
-## WiFi range problems
-### Analyze and measure
 
-* make a sketch of your setup 
+Use fixed IP addresses for the configuration.
+Test the configuration steps individually and one after the other as described in the sections above.
+Test the Raspi AP separately, without Seestar and without seestar_alp the registration of the control device must work first. 
+
+## WiFi range problems
+
+We use devices with small internal WiFi antennas here, it is completely normal that the range is then also very limited. The best thing to do first is to make a simple drawing with the arrangement and distances of the devices as you want to use them. If you have tested the maximum usable distances individually as indicated above, you can then estimate what additional measures may be necessary if these are not sufficient. As a simple empirical value, you can assume a maximum distance of 10-20 m between the individual components in the configuration described so far (the ?? in the drawing in the Preface section).
+
 ### Wireless-only solutions
 https://linux-hardware.org/?id=usb:7392-7822
 
