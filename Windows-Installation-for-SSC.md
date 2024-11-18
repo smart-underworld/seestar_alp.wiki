@@ -1,3 +1,5 @@
+[Video Tutorial](https://www.youtube.com/watch?v=KipyTFPds00)
+
 # Step 1 - Prepare
 * Read through the [README.md](https://github.com/smart-underworld/seestar_alp/blob/main/README.md) up to the **Installation** portion.<br>
 * There is a link to the [releases](https://github.com/smart-underworld/seestar_alp/releases) of the seestar_alp application, which is where you will find the download.<br>
