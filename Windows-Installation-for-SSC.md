@@ -1,4 +1,4 @@
-You can check out the video tutorial for this here --> **[Video Tutorial](https://www.youtube.com/watch?v=KipyTFPds00)**
+**## You can check out the video tutorial for this here --> **[Video Tutorial](https://www.youtube.com/watch?v=KipyTFPds00)****
 
 # Step 1 - Prepare
 * Read through the [README.md](https://github.com/smart-underworld/seestar_alp/blob/main/README.md) up to the **Installation** portion.<br>
