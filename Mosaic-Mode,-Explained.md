@@ -1,6 +1,6 @@
 Here are a few notes on how to properly setup a mosaic:
 
-![current mosaic screenshot](https://github.com/smart-underworld/seestar_alp/blob/main/doc/wiki_images/mosaic_panel_screenshot.png)
+![current mosaic screenshot](https://github.com/user-attachments/assets/d0276a89-f049-430c-95cb-31cad61a5e54)
 
 - Panel Overlap guideline
   -  20% in EQ mode
@@ -10,7 +10,7 @@ Here are a few notes on how to properly setup a mosaic:
   - if you want to capture only a subset of the full set of panels of a mosaic
   - example: 23;12;21 will only capture panels 12, 21 an 23 - in this order
 
-![selected panels naming convention](https://github.com/smart-underworld/seestar_alp/blob/main/doc/wiki_images/mosaic_panel_numbering.png)
+![selected panels naming convention](https://github.com/user-attachments/assets/71d706f6-51f7-4ec2-a8bb-f2870a0e5e0f)
 
 - split mosaic across multiple Seestars:
   - in Federation mode, you can specify how the panels of size m are captured with the Seestar array of size n:
