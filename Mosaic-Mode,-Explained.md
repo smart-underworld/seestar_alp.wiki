@@ -19,8 +19,8 @@ Here are a few notes on how to properly setup a mosaic:
 
 - total session time:
   - this is the capture time for the mosaic if all the panels were to be captured
-  - this determines the capture time for each panel by the formular : <capture_time> = <total session time> / <number of panels of a mosaic>
-  - if selected_panels are specified, then run time can be estimated to be <capture_time> * <num_selected_panels>
+  - this determines the capture time for each panel by the formular : `<capture_time> = <total session time> / <number of panels of a mosaic>`
+  - if selected_panels are specified, then run time can be estimated to be `<capture_time> * <num_selected_panels>`
 
 - max number of Seestars used:
   - in the very near future, a new parameter will be exposed to specify the maximum number of Seestars out of a federation array to be used to service a mosaic
