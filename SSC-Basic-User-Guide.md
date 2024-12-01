@@ -1,6 +1,4 @@
-**_Work In Progress_**
-
-*Based on Version: v2.2.2 (2024-10-23)*
+*Based on Version: v2.3.4 (2024-12-01)*
 
 **Note**: SSC is rapidly developing, so screenshots here may not exactly match later versions.
 
@@ -32,7 +30,14 @@ The lower section allows you to select and send commands from dropdown lists to 
 
 The Output box shows the status or information returned from the scope, which varies widely based on the command.
 
-![Commands lower section screenshot](https://github.com/user-attachments/assets/eea146eb-38e8-40a5-9b73-7b13853c97da)
+![image](https://github.com/user-attachments/assets/0e58e43f-d13d-4507-a744-bae4879719d9)
+
+# Guest Mode
+
+This displays the control/guest status of the connection to the Seestar. In later firmware versions only one device can be in control of the Seestar at a time. If you want to switch control away from seestar_alp e.g. back to the conventional App then use the Release Control button.
+
+![image](https://github.com/user-attachments/assets/9c72a4f8-ecc2-48e8-80d9-89e2b4a6c3b9)
+
 
 # Goto
 
@@ -48,7 +53,11 @@ The first section mirrors the GOTO page, while the second section adds exposure 
 
 # Live
 
-The Live view page is an experimental feature and will be documented upon general release.
+** WORK IN PROGRESS **
+The Live view page will be documented shortly.
+![image](https://github.com/user-attachments/assets/f05a1d0c-f69c-4ccc-bc74-33b8d60cae16)
+
+
 
 # Mosaic
 
