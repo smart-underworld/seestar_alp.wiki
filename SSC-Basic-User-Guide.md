@@ -127,6 +127,6 @@ Displays various statistics about the selected Seestar (some information also ap
 
 # Support
 
-This page helps you gather information for developers when reporting a bug.
+This page has various links to the documentation wiki, Discord channels and feature request web pages. The support Bundle part helps you gather information for developers when reporting a bug.
 
-![Support page screenshot](https://github.com/user-attachments/assets/5f1794d1-044a-4408-ab1e-45e9b173ff56)
+![image](https://github.com/user-attachments/assets/0accb72a-f900-4edf-b94e-4463ca7ebd88)
