@@ -34,7 +34,7 @@ Defaults to 127.0.0.1, for a RaspberryPi installation this should be 0.0.0.0
 **Port & IMG port**  
 Seestar communication ports, do not change from 5555 and 7556
 
-**STport & SThost**  
+**Stellarium Host & Stellarium Port**  
 These control the connection to Stellarium if you want to read target RA/Dec coordinates from Stellarium - see separate [Stellarium Wiki](https://github.com/smart-underworld/seestar_alp/wiki/Stellarium) page. If Stellarium is running on the same machine as Seestar_alp then set this to `localhost` otherwise enter the IP address of the Stellarium machine.
 
 **Timeout**  
