@@ -53,8 +53,14 @@ The first section mirrors the GOTO page, while the second section adds exposure 
 
 # Live
 
-** WORK IN PROGRESS **
-The Live view page will be documented shortly.
+** WORK IN PROGRESS **  
+When the Seestar is not imaging then you can select the imaging type: Star, Sun, Moon, Planet or Scenery.  
+![image](https://github.com/user-attachments/assets/09410cc1-9757-465e-a7d0-8bbcae2dc3c4)
+
+When imaging is in progress then the page will display the live view and a number of imaging controls (similar to those found in the Seestar app).  
+These include:- Focus (auto or Manual), Exposure, Start recording, Goto.
+A joystick-like control allows the Seestar to be moved and an information panel displays key information about the mode, RA/Dec coordinates and a calculation of SNT (signal-to-noise ratio).  
+
 ![image](https://github.com/user-attachments/assets/f05a1d0c-f69c-4ccc-bc74-33b8d60cae16)
 
 
