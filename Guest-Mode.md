@@ -14,7 +14,7 @@ Advanced Settings -> Guest Mode -> Release Control
 
 <img alt="SeeStar Release control" src="https://github.com/user-attachments/assets/1dd62654-6843-4e81-ae50-8f5a8acac93c" width="20%" />
 
-# Claiming / Releasing control with SSC
+# Claiming / Releasing control with SSC Control page
 
 SSC will claim control if launched first if no client has grabbed control.
 
@@ -24,4 +24,13 @@ To explicitly claim, or release control - this can be done in the SSC's command 
 
 *Note* that you must release control from whatever client has it before you can claim control from SSC.
 
+# Guest mode page
+
+As of v2.3.4, SSC has a "Guest Mode" page, to indicate what clients are connected to the scope, and who has control.
+
+An example video is below, showing ALP running on a Mac, a Raspberry Pi, and the SeeStar app on an iPhone.
+Control is released, then gained again
+
+
+https://github.com/user-attachments/assets/d7c357f1-e224-4b95-886e-ab65dfea05e0
 
