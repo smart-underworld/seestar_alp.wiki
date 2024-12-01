@@ -24,6 +24,13 @@ To explicitly claim, or release control - this can be done in the SSC's command 
 
 *Note* that you must release control from whatever client has it before you can claim control from SSC.
 
+# Home / Stats page
+
+Whether ALP has control, and the connected clients can be seen on this page
+
+
+<img width="603" alt="Screenshot 2024-11-30 at 9 06 45 PM" src="https://github.com/user-attachments/assets/847d6a41-1e25-4b05-a191-01ff615c2a39">
+
 # Guest mode page
 
 As of v2.3.4, SSC has a "Guest Mode" page, to indicate what clients are connected to the scope, and who has control.
