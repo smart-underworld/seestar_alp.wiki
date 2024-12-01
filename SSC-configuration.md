@@ -154,6 +154,7 @@ Optionally each Seestar may be given a different scope\_aim\_alt and scope\_aim\
 Buttons allow you to add additional devices or select existing devices and delete them.
 
 Entries for additional Seestars should be commented out in config.toml unless you plan to connect them otherwise you may find some delays in the webpages as Seestar_alp will keep trying to communicate with them.
+_**NOTE: After adding or deleting Seestar devices you MUST also click Save at the bottom of the page.**_
 
 `[[seestars]]`  
 `name = "Seestar Alpha"`  
