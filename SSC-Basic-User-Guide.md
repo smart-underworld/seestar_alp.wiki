@@ -96,18 +96,20 @@ Note: Planning is an experimental page so you must turn on the Experimental sett
 The Schedule page is the core of SSC's automated observing. Here, users can combine activities for a whole night of observations. The top part shows scheduled activities (future updates may allow schedule editing). Import/export options are available.
 
 In the lower section, select items, configure them, and add to the schedule. Available options include:
+- Startup
 - Wait Until
 - Wait For
 - Auto Focus
+- Light Pollution Filter
+- Dew Heater
 - Image
 - Mosaic
+- Park Scope
 - Shutdown
-- LP Filter
-- Dew Heater
 
 Click **Start** to begin the schedule.
 
-![Schedule page screenshot](https://github.com/user-attachments/assets/673075fc-354b-4af1-b649-fb037e13a51e)
+![image](https://github.com/user-attachments/assets/66eed985-d44c-4a4f-9ca1-4085ef18b68a)
 
 # Settings
 
