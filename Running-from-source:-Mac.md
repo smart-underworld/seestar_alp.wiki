@@ -13,7 +13,7 @@ curl -s https://raw.githubusercontent.com/smart-underworld/seestar_alp/main/mac/
 This will:
 
 1. Clone the seestar_alp software from github
-2. Install the python dependencies needed for the application
+2. Install the python dependencies needed for the application in a python virtual environment
 
 ## Updating
 
@@ -30,6 +30,8 @@ cd seestar_alp
 git pull
 pip install -r requirements.txt
 ```
+
+Also see [Python virtualenv on a mac](https://github.com/smart-underworld/seestar_alp/wiki/Python-virtualenv-on-a-mac) for details on python virtual environments.
 
 ## Running
 ```
