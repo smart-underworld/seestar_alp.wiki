@@ -9,7 +9,24 @@ https://github.com/smart-underworld/seestar_alp/blob/main/README.md
 # Quick Start
 For newbies without much technical background, I highly recommend you start with a Raspberry Pi (4 or 5). We have a simple install script, and the documentation is first class:
 
-https://github.com/smart-underworld/seestar_alp/tree/main/raspberry_pi
+https://github.com/smart-underworld/seestar_alp/wiki/Running-from-source:-Raspberry-Pi
+
+# Running on different operating systems
+
+## Standalone
+Pre-built standalone packages contain all python prerequisites in a .zip file
+- [Windows](https://github.com/smart-underworld/seestar_alp/wiki/Running-standalone:-Windows)
+
+## Source Code
+Standalone packages are not available on all operating systems.
+
+If you aren't running Windows, or want to see/develop on the source, running from source code is a good option
+
+NOTE: These options require additional software to run
+
+- [Windows](https://github.com/smart-underworld/seestar_alp/wiki/Running-from-source:-Windows)
+- [Raspberry Pi](https://github.com/smart-underworld/seestar_alp/wiki/Running-from-source:-Raspberry-Pi)
+- [Mac](https://github.com/smart-underworld/seestar_alp/wiki/Running-from-source:-Mac)
 
 # Tips
 See the right sidebar pages for tips and FAQ
