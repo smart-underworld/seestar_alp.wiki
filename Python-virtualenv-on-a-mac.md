@@ -1,5 +1,11 @@
 # Intro
 
+*NOTE* This page has largely been made redundant by the `mac/setup.sh` script. I'll leave it here for anyone who would like to do these steps manually - but going forward, that script will be the preferred mechanism for setup.
+
+
+***
+
+
 Python has the ability to run "virtual environments" - where different versions of python can be utilized for different parts of the filesystem.
 
 At the time of writing this, the Raspberry Pi reference for seestar_alp runs on python version 3.12.5, where my mac runs on 3.9.11. Lets make it so the seestar_alp code runs on 3.12.5
