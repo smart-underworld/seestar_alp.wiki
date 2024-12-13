@@ -14,6 +14,7 @@ This will:
 
 1. Clone the seestar_alp software from github
 2. Install the python dependencies needed for the application in a python virtual environment
+3. Modify your shell (~/.zprofile) to use the new python virtual environment
 
 ## Updating
 
