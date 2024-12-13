@@ -30,3 +30,11 @@ cd seestar_alp
 git pull
 pip install -r requirements.txt
 ```
+
+## Running
+```
+cd seestar_alp
+python ./root_app.py
+```
+
+Once you see the message "Startup Complete" - the web interface should be available in your browser at http://localhost:5432/
