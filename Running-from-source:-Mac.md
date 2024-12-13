@@ -1,5 +1,3 @@
-# Running from source: Mac
-
 ## Overview
 
 Mac systems have a UNIX underpinning, and are ideal for running python based programs (which SSC is)
