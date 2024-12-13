@@ -11,6 +11,8 @@ For newbies without much technical background, I highly recommend you start with
 
 https://github.com/smart-underworld/seestar_alp/wiki/Running-from-source:-Raspberry-Pi
 
+A basic user guide can be found [here](https://github.com/smart-underworld/seestar_alp/wiki/SSC-Basic-User-Guide)
+
 # Installation
 
 ## Standalone
@@ -29,4 +31,6 @@ NOTE: These options require additional software to run
 - [Mac](https://github.com/smart-underworld/seestar_alp/wiki/Running-from-source:-Mac)
 
 # Tips
-See the right sidebar pages for tips and FAQ
+See the right sidebar pages for tips and [FAQ](https://github.com/smart-underworld/seestar_alp/wiki/FAQ)
+
+See the [SSC Basic User Guide](https://github.com/smart-underworld/seestar_alp/wiki/SSC-Basic-User-Guide) for an overview of the UI
