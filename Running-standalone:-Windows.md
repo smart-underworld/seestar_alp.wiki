@@ -23,3 +23,6 @@ The web interface should be available in your browser at <http://localhost:5432/
 If you need to modify the config.toml file it is located in the _internal subdirectory.
 Log files named alpaca.log will be written to the same directory as the executable
 Ctrl-c will close the windows when you are finished
+
+# Updating from prior version
+Rename the directory that you are currently using for the code and download and install the new version.  This give you a way to revert to the old version if there is an issue.  You will need to make any changes to your config.toml in the new version.
