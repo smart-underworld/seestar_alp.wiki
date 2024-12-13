@@ -11,7 +11,7 @@ For newbies without much technical background, I highly recommend you start with
 
 https://github.com/smart-underworld/seestar_alp/wiki/Running-from-source:-Raspberry-Pi
 
-# Running on different operating systems
+# Installation
 
 ## Standalone
 Pre-built standalone packages contain all python prerequisites in a .zip file
