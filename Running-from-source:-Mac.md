@@ -26,9 +26,9 @@ cd seestar_alp
 source ~/.zprofile
 ```
 
-NOTE: The last line is needed before starting SSC in the same shell as the update happens - otherwise, the proper version of python will not be found.
+*NOTE:* The last line is needed before starting SSC in the same shell as the update happens - otherwise, the proper version of python will not be found.
 
-The alternative is to launch a new shell window.
+The alternative is to launch a new shell window, for it to be automatically picked up as part of the shell initialization.
 
 ### Manually
 ```
