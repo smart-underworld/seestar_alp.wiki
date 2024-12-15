@@ -42,7 +42,7 @@ Also see [Python virtualenv on a mac](https://github.com/smart-underworld/seesta
 ## Running
 ```
 cd seestar_alp
-python ./root_app.py
+python3 ./root_app.py
 ```
 
 Once you see the message "Startup Complete" - the web interface should be available in your browser at http://localhost:5432/
