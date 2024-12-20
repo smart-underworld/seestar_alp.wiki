@@ -55,7 +55,7 @@ horizon_line_color =  .25,.15,.15
 minimal_brightness = 0.15
 
 [location]
-light_pollution = 7
+light_pollution = 5
 atmospheric_extinction_coefficient = 0.29
 atmospheric_temperature = 10
 ; The next line with value -1 translates to "compute from altitude and standard atmosphere model"
