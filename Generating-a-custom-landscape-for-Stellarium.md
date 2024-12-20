@@ -92,15 +92,6 @@ type = spherical
 maptex = horizon.png
 angle_rotatez = -41 ;Fine tune this to your site
 
-; dark green
-ground_color = .15,.45,.05
-; Color for the line. It will not be drawn if this is not defined. This color will not be dimmed at night.
-horizon_line_color =  .85,.45,.15
-; specify a minimum brightness value 0..1 to have the ground always visible if you also select the minimal landscape brightness setting in the GUI.
-minimal_brightness = 0.12
-
-polygonal_horizon_list = horizon.hrz
-
 [location]
 planet = Earth
 country = USA
