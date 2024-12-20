@@ -4,7 +4,7 @@ I did this on iOS, and OSX using two paid tools - but I presume the details are 
 
 ## Software used:
 
-[Observer Pro](https://observer.pro/) is a paid app for iOS for astronomy planning. One of the features it has, is the ability to create horizon measurements, and export them to a .hrz file - which contains values measuring az/alt in a text format
+[Observer Pro](https://observer.pro/) is a paid app for iOS for astronomy planning. One of the features it has, is the ability to create horizon measurements, and export them to a .hrz file - which contains values measuring az/el in a text format
 
 [Affinity Photo](https://affinity.serif.com/en-us/photo/) is a paid image editing app that I use for astrophotography...it also happens to have panorama stitching capabilities.
 
