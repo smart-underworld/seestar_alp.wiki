@@ -77,7 +77,7 @@ Ideally, you would use a tool that could create an image sphere...but I couldn't
 6. Expand the canvas from `Document -> Resize Canvas` - make the document 4096x2048, keeping the existing panorama centered in the document
 7. Using the lasso tool - delete everything above your horizon - Eg, above trees, house lines, etc
 8. Move the actual horizon line to the midpoint of the Y axis @ 1024px
-9. Make a new layer behind he panorama layer
+9. Make a new layer behind the panorama layer
 10. Using the rectangular selection tool, select any part of the canvas visible below the bottom of the panorama.
 11. Using the fill tool - fill this selection in with a solid color of your choice
 12. Save the file, and export to a file - we'll use `horizon.png` for this
