@@ -92,6 +92,8 @@ type = spherical
 maptex = horizon.png
 angle_rotatez = -41 ;Fine tune this to your site
 
+minimal_brightness = 0.12
+
 [location]
 planet = Earth
 country = USA
