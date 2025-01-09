@@ -23,6 +23,8 @@ For the Operating System Selection you can choose what makes you happy. If you a
 
 Next the [Raspberry Pi imager](https://www.raspberrypi.com/software/) will prompt for the OS customization.  Edit the settings and on the GENERAL tab set the hostname, set up a username and password, configure the wireless lan, and set the time zone and keyboard layout.  Select the SERVICES tab and enable SSH. Save and select YES to apply the customizations.
 
+When setting the hostname set it to something other than seestar.  Setting the hostname to seestar will conflict with the hostname set on the SeeStar (seestar.local) by default.  Use seestaralp, seestarssc, or what ever you would like that is not seestar.  This hostname is what you will use to access SeeStar Alp.
+
 The selected Raspberry Pi OS with the customizations will be written to the SD Card and verified.  This will take a few minutes.  Once completed install the SD Card in the Raspberry Pi and power it on.
 
 ## Installing SeeStar Alp
