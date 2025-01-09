@@ -130,7 +130,8 @@ Eg:
 ## Reinstalling SeeStar Alp
 If the SeeStar Alp software becomes corrupt and needs to be reinstalled you can do so while saving your configuration settings using the following script:
 
-`# Change to home dir
+```
+# Change to home dir
 cd ~
 
 # Stop services
@@ -153,7 +154,8 @@ cp ./config.toml ./seestar_alp/device/config.toml
 
 # start the services again
 sudo systemctl start seestar.service
-sudo systemctl start INDI.service`
+sudo systemctl start INDI.service
+```
 
 ## Getting help
 
