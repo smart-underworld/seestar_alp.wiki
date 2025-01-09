@@ -45,7 +45,7 @@ This will:
 5. Set up [systemd](https://en.wikipedia.org/wiki/Systemd) services to start the seestar service at boot time
 6. Starts the service
 
-Once the SeeStar Alp set up completes and the service is started you should be able to access the Simple SeeStar Controller (SSC) from a web browser using the address http://hostname.local:5432/ (replace hostname with the hostname of the Raspberry Pi).
+Once the SeeStar Alp setup completes and the service is started you should be able to access the Simple SeeStar Controller (SSC) from a web browser using the address http://hostname.local:5432/ (replace hostname with the hostname of the Raspberry Pi).
 
 ### YouTube and Other Resources
 
