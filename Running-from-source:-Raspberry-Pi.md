@@ -21,11 +21,11 @@ Launch the [Raspberry Pi imager](https://www.raspberrypi.com/software/) and sele
 
 For the Operating System Selection you can choose what makes you happy. If you are using this as a purpose built device to run just SeeStar Alp then the Raspberry Pi OS Lite (64-bit) is a great choice.  If you want to run a browser and Stellarium on the Raspberry Pi along with SeeStar Alp then the Raspberry Pi OS (64-bit) includes the desktop and other bits needed for that.
 
-Next the [Raspberry Pi imager](https://www.raspberrypi.com/software/) will prompt for the OS customization.  Edit the settings and on the GENERAL tab set the hostname, set up a username and password, configure the wireless lan, and set the time zone and keyboard layout.  Select the SERVICES tab and enable SSH. Save and select YES to apply the customizations.
+Next the [Raspberry Pi imager](https://www.raspberrypi.com/software/) will prompt for the OS customization.  Edit the settings and on the GENERAL tab set the hostname, set up a username and password, configure the wireless lan, and set the time zone and keyboard layout.  Select the SERVICES tab and enable SSH. 
 
 When setting the hostname set it to something other than seestar.  Setting the hostname to seestar will conflict with the hostname set on the SeeStar (seestar.local) by default.  Use seestaralp, seestarssc, or what ever you would like that is not seestar.  This hostname is what you will use to access SeeStar Alp.
 
-The selected Raspberry Pi OS with the customizations will be written to the SD Card and verified.  This will take a few minutes.  Once completed install the SD Card in the Raspberry Pi and power it on.
+Once you have the customization set, Save and select YES to apply the customizations. The selected Raspberry Pi OS with the customizations will be written to the SD Card and verified.  This will take a few minutes.  Once completed install the SD Card in the Raspberry Pi and power it on.
 
 ## Installing SeeStar Alp
 These insructions are based from a fresh install of Raspberry Pi OS Lite (64 bit), written by the [Raspberry Pi imager](https://www.raspberrypi.com/software/) as outlined above. 
