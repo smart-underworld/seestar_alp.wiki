@@ -127,6 +127,34 @@ Eg:
 
 `journalctl -u seestar`
 
+## Reinstalling SeeStar Alp
+If the SeeStar Alp software becomes corrupt and needs to be reinstalled you can do so while saving your configuration settings using the following script:
+
+`# Change to home dir
+cd ~
+
+# Stop services
+sudo systemctl stop seestar.service
+sudo systemctl stop INDI.service
+
+# Back up config.toml
+cp ./seestar_alp/device/config.toml .
+
+# remove and redo the setup
+rm -rf ./seestar_alp
+curl -s https://raw.githubusercontent.com/smart-underworld/seestar_alp/main/raspberry_pi/setup.sh | bash
+
+# stop the services again
+sudo systemctl stop seestar.service
+sudo systemctl stop INDI.service
+
+# restore your config
+cp ./config.toml ./seestar_alp/device/config.toml
+
+# start the services again
+sudo systemctl start seestar.service
+sudo systemctl start INDI.service`
+
 ## Getting help
 
 This is very much still a system under development. Things go wrong.
