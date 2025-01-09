@@ -19,7 +19,7 @@ Use the [Raspberry Pi imager](https://www.raspberrypi.com/software/) to write a 
 
 Launch the [Raspberry Pi imager](https://www.raspberrypi.com/software/) and select the Raspberry Pi Device you are imaging for (Pi5, Pi4, Pi3, etc), select the Operating System, then choose the storage (the SD Card) where the OS should be written.
 
-For the Operating System Selection you can choose what makes you happy. If you are using this as a purpose built device to run just SeeStar Alp then the Raspberry Pi OS Lite (64-bit) is a great choice.  If you want to run a browser and Stellarium on the Raspberry Pi along with SeeStar Alp then the Raspberry Pi OS (64-bit) includes the desktop and other bits needed for that.
+For the Operating System Selection you can choose what makes you happy but make sure it is a 64-bit OS. If you are using this as a purpose built device to run just SeeStar Alp then the Raspberry Pi OS Lite (64-bit) is a great choice.  If you want to run a browser and Stellarium on the Raspberry Pi along with SeeStar Alp then the Raspberry Pi OS (64-bit) includes the desktop and other bits needed for that.
 
 Next the [Raspberry Pi imager](https://www.raspberrypi.com/software/) will prompt for the OS customization.  Edit the settings and on the GENERAL tab set the hostname, set up a username and password, configure the wireless lan, and set the time zone and keyboard layout.  Select the SERVICES tab and enable SSH. 
 
