@@ -14,8 +14,19 @@ Most any Pi with networking should work.
 We recommend Pi 3 or newer.
 Avoid Pi Zero, and Pico variants.
 
-## Installing
-These insructions are based from a fresh install of Raspberry Pi OS Lite (64 bit), written by the [Raspberry Pi imager](https://www.raspberrypi.com/software/)
+## Building Raspberry Pi
+Use the [Raspberry Pi imager](https://www.raspberrypi.com/software/) to write a Raspberry Pi OS to a micro SD Card.  The size of the SD Card will depend on what else you may using the Raspberry Pi for, but 32 GB should be more than sufficient.
+
+Launch the [Raspberry Pi imager](https://www.raspberrypi.com/software/) and select the Raspberry Pi Device you are imaging for (Pi5, Pi4, Pi3, etc), select the Operating System, then choose the storage (the SD Card) where the OS should be written.
+
+For the Operating System Selection you choose whatever makes you happy. If you are using this as a purpose built device to run just SeeStar Alp then the Raspberry Pi OS Lite (64-bit) is a great choice.  If you want to run a browser and Stellarium on the Raspberry Pi along with SeeStar Alp then the Raspberry Pi OS (64-bit) includes the desktop and other bits needed for that.
+
+Next the [Raspberry Pi imager](https://www.raspberrypi.com/software/) will prompt for the OS customization.  Edit the settings and on the GENERAL tab set the hostname, set up a username and password, configure the wireless lan, and set the time zone and keyboard layout.  Select the SERVICES tab and enable SSH. Save and select YES to apply the customizations.
+
+The selected Raspberry Pi OS with the customizations will be written to the SD Card and verified.  This will take a few minutes.  Once completed install the SD Card in the Raspberry Pi and power it on.
+
+## Installing SeeStar Alp
+These insructions are based from a fresh install of Raspberry Pi OS Lite (64 bit), written by the [Raspberry Pi imager](https://www.raspberrypi.com/software/) as outlined above. 
 
 To automatically set up the Raspberry Pi for Seestar_alp, run the following command as a non-root user:
 
@@ -32,7 +43,7 @@ This will:
 5. Set up [systemd](https://en.wikipedia.org/wiki/Systemd) services to start the seestar service at boot time
 6. Starts the service
 
-### YouTube links
+### YouTube and Resources
 
 There have been some YouTube tutorials on how to set up a Raspberry Pi
 
@@ -41,6 +52,10 @@ There have been some YouTube tutorials on how to set up a Raspberry Pi
 [SeeStarALP RPi Demo](youtube.com/watch?v=0nhUNr_uNZA)
 
 [Seestar ALP Install on Raspberry Pi P400](https://www.youtube.com/watch?v=Cm44uHXo5Rw)
+
+Blog posts:
+
+[Simple SeeStar Controller with SeeStar Alp on a Raspberry Pi](http://www.suffolksky.com/2025/01/07/simple-seestar-controller-with-seestar-alp-on-a-raspberry-pi/)
 
 ## Updating
 
