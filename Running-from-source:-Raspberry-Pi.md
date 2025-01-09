@@ -27,6 +27,8 @@ When setting the hostname set it to something other than seestar.  Setting the h
 
 Once you have the customization set, Save and select YES to apply the customizations. The selected Raspberry Pi OS with the customizations will be written to the SD Card and verified.  This will take a few minutes.  Once completed install the SD Card in the Raspberry Pi and power it on.
 
+After booting the Raspberry Pi should be accessible using SSH.  If not validate your wireless lan settings.
+
 ## Installing SeeStar Alp
 These insructions are based from a fresh install of Raspberry Pi OS Lite (64 bit), written by the [Raspberry Pi imager](https://www.raspberrypi.com/software/) as outlined above. 
 
@@ -61,7 +63,7 @@ Blog posts:
 
 [Simple SeeStar Controller with SeeStar Alp on a Raspberry Pi](http://www.suffolksky.com/2025/01/07/simple-seestar-controller-with-seestar-alp-on-a-raspberry-pi/)
 
-## Updating
+## Updating SeeStar Alp
 
 An update script is provided to properly stop the seestar service, and update the software appropriately
 
@@ -69,7 +71,12 @@ To update, on the raspberry pi run the following command:
 ```
 ~/seestar_alp/raspberry_pi/update.sh
 ```
-
+Sometimes on major updates the script itself needs to be updated before you run it (e.g. you may receive errors during the update). In this case use the following commands:
+```
+cd ~/seestar_alp
+git pull
+./raspberry_pi/update.sh --force
+```
 ## Checking logs
 
 In the event of something going wrong, the first thing to check is the log from the service.
