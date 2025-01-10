@@ -1,4 +1,4 @@
-*Based on Version: v2.3.4 (2024-12-01)*
+*Based on Version: v2.4.0 (2025-01-10)*
 
 **Note**: SSC is rapidly developing, so screenshots here may not exactly match later versions.
 
@@ -90,6 +90,15 @@ Note: Planning is an experimental page so you must turn on the Experimental sett
 - Twilight Times and Clear Outside forecast are also available.
 
 ![Forecast screenshot](https://github.com/user-attachments/assets/14e759e4-e1f4-43ab-8462-cb00745e11a9)
+
+# PA Refinement 
+
+This page (also previous labelled as Blind Polar Alignment) is used to help setup and EQ mounted Seestar and adjust the mount so that the scope is correctly polar aligned even if you cannot see Polaris.
+
+The page is only enabled if you have the Experimental flag set in the SCC Config.
+
+![image](https://github.com/user-attachments/assets/6849b273-54d4-4c18-b9b6-a6cf158e01bd)
+
 
 # Schedule
 
