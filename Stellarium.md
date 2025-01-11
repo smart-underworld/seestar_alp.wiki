@@ -1,6 +1,6 @@
 # Recommended version
 
-The currently recommended version of stellarium is 24.3 qt5
+The currently recommended minimum version of stellarium is 24.3 qt5
 
 # Importing Coordinates
 
