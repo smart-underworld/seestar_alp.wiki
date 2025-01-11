@@ -23,7 +23,7 @@ Run:
 ```
 cd seestar_alp
 ./mac/update.sh
-source ~/.zprofile
+source ~/.zshrc
 ```
 
 *NOTE:* The last line is needed before starting SSC in the same shell as the update happens - otherwise, the proper version of python will not be found.
