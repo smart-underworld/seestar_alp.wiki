@@ -34,7 +34,7 @@ To import coordinates of an object or view from stellarium you must first enable
 
 Once Stellarium is confirmed to be working correctly you can proceed to setting up SSC/Alp.
 
-In the SSC Config section enter the IP address of the machine running Stellarium in ST Host, and the port you noted / entered earlier in ST Port and click save at the bottom of the page.
+In the SSC Config section enter the IP address of the machine running Stellarium in Stellarium Host, and the port you noted / entered earlier in Stellarium Port and click save at the bottom of the page.
 
 Retrieving coordinates is as simple as selecting an item or moving the camera view to an area in Stellarium and then clicking the retreive button in SSC.
 
