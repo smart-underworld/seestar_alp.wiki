@@ -165,7 +165,7 @@ sudo systemctl start INDI.service
 
 ```
 ## Tips
-Avoid using mDNS.  Set DHCP reservations for the SeeStar and SeeStar Alp. Configure connectivity using the IP Addresses. 
+Avoid using mDNS.  Set DHCP reservations for the SeeStar and SeeStar Alp. Configure connectivity for SeeStar Alp to Seestar and Stellarium to SeeStar Alp to use the IP Addresses not mDNS (.local). 
 
 ## Getting help
 
