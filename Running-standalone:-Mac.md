@@ -4,7 +4,8 @@
 
 ## Installation
 The easiest way to install and run on Mac is to download a zip file that will allow you to run from one binary file and everything will come up.
-**Note that ONLY apple silicon Macs are supported at this time**
+
+** **Note that ONLY apple silicon Macs are supported at this time. Intel based Macs will not work with this download** **
 
 ***
 
