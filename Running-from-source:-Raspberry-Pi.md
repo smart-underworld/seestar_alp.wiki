@@ -55,7 +55,7 @@ There have been some YouTube tutorials on how to set up a Raspberry Pi
 
 [Discover Easy Seestar Automation with Raspberry Pi](https://youtu.be/DoCsGYKzDFE)
 
-[SeeStarALP RPi Demo](youtube.com/watch?v=0nhUNr_uNZA)
+[SeeStarALP RPi Demo](https://www.youtube.com/watch?v=0nhUNr_uNZA)
 
 [Seestar ALP Install on Raspberry Pi P400](https://www.youtube.com/watch?v=Cm44uHXo5Rw)
 
@@ -162,7 +162,10 @@ cp ./config.toml ./seestar_alp/device/config.toml
 # start the services again
 sudo systemctl start seestar.service
 sudo systemctl start INDI.service
+
 ```
+## Tips
+Avoid using mDNS.  Set DHCP reservations for the SeeStar and SeeStar Alp. Configure connectivity using the IP Addresses. 
 
 ## Getting help
 
