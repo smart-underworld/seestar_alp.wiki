@@ -169,9 +169,6 @@ sudo systemctl start seestar.service
 sudo systemctl start INDI.service
 
 ```
-## Tips
-Avoid using mDNS.  Set DHCP reservations for the SeeStar and SeeStar Alp. Configure connectivity for SeeStar Alp to Seestar and Stellarium to SeeStar Alp to use the IP Addresses not mDNS (.local). 
-
 ## Getting help
 
 This is very much still a system under development. Things go wrong.
@@ -207,3 +204,6 @@ Eg:
 Host: my-s50-pi.local
 Post 7624
 ```
+
+## Tips
+Avoid using mDNS.  Set DHCP reservations for the SeeStar and SeeStar Alp. Configure connectivity for SeeStar Alp to Seestar and Stellarium to SeeStar Alp to use the IP Addresses not mDNS (.local). 
