@@ -64,7 +64,9 @@ Blog posts:
 [Simple SeeStar Controller with SeeStar Alp on a Raspberry Pi](http://www.suffolksky.com/2025/01/07/simple-seestar-controller-with-seestar-alp-on-a-raspberry-pi/)
 
 ## Connectivity
+SeeStar in Station Mode connecting to the same wireless network as the SeeStar Alp.  Connecting to the SSC can be over wired or wireless.
 ![SeeStar Alp](https://github.com/herseyc/herseyc/blob/main/images/seestar_alp_configuration.jpg)
+The Raspberry Pi running SeeStar Alp can also be set up as a [wireless access point as described here](https://github.com/smart-underworld/seestar_alp/wiki/Raspi-WiFi-Access-Point-%E2%80%90-Configuration-and-Troubleshooting).
 
 ## Updating SeeStar Alp
 
