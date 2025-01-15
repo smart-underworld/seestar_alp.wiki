@@ -63,6 +63,9 @@ Blog posts:
 
 [Simple SeeStar Controller with SeeStar Alp on a Raspberry Pi](http://www.suffolksky.com/2025/01/07/simple-seestar-controller-with-seestar-alp-on-a-raspberry-pi/)
 
+## Connectivity
+![SeeStar Alp](https://github.com/herseyc/herseyc/blob/main/images/seestar_alp_configuration.jpg)
+
 ## Updating SeeStar Alp
 
 An update script is provided to properly stop the seestar service, and update the software appropriately
