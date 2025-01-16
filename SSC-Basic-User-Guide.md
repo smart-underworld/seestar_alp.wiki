@@ -136,6 +136,13 @@ Displays various statistics about the selected Seestar (some information also ap
 
 ![Stats page screenshot](https://github.com/user-attachments/assets/5c8bd6f2-ce87-4091-88e3-33d4e09589ca)
 
+# Platform  
+
+This page will display options specific to the type of computer platform that you are using to run seestar_alp on. You might use this page at the end of an observing session to shutdown the host platform cleanly. For example the options on a Raspberry Pi platform are
+
+![image](https://github.com/user-attachments/assets/dcb2dd81-d992-4ab4-a957-ff22dc99311d)
+
+
 # Support
 
 This page has various links to the documentation wiki, Discord channels and feature request web pages. The support Bundle part helps you gather information for developers when reporting a bug.
