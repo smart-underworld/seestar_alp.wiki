@@ -82,6 +82,8 @@ cd ~/seestar_alp
 git pull
 ./raspberry_pi/update.sh --force
 ```
+As part of the update process a copy or "backup" of the current configuration in the  ~/seestar_alp/device/config.toml file is made. The configuration backup can be found at ~/seestar_alp/device/config.toml.bak
+
 ## Checking logs
 
 In the event of something going wrong, the first thing to check is the log from the service.
