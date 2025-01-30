@@ -28,6 +28,8 @@ To explicitly claim, or release control - this can be done in the SSC's command 
 
 *Note* that you must release control from whatever client has it before you can claim control from SSC.
 
+You can now disable guest mode. Doing so will make your life easier, unless you're worried about other people trying to grab control of your scope.
+
 # Home / Stats page
 
 Whether ALP has control, and the connected clients can be seen on this page
