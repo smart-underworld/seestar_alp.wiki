@@ -10,7 +10,10 @@ If the SeeStar app is launched first, SSC will enter Guest mode, and most functi
 
 To get the SeeStar app to release control, go to:
 
-Advanced Settings -> Guest Mode -> Release Control
+Advanced Settings -> Demonstration Mode
+<img alt="demo mode" src="https://github.com/user-attachments/assets/a7a0a5a4-6356-483a-af9f-fb0640811f6b" width="20%" />
+
+If Guest mode is enabled, press the small info icon (i) next to the text - then press the "Release control" button 
 
 <img alt="SeeStar Release control" src="https://github.com/user-attachments/assets/1dd62654-6843-4e81-ae50-8f5a8acac93c" width="20%" />
 
