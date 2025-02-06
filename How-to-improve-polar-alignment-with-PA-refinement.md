@@ -1,9 +1,8 @@
 
 
-For members using the new Polar Alignment Refinement feature in seestar_alp, and find the time it takes the red dot to change after an adjustment of the wedge seems too long, or does not move at all, here ar
-e a few tips...
+For members using the new Polar Alignment Refinement feature in seestar_alp, and find the time it takes the red dot to change after an adjustment of the wedge seems too long, or does not move at all, here are a few tips...
 
-- the red dot moves once and only once after every wedge adjustment. 
+- the red dot moves once and only once after every wedge adjustment and it platesolves successfully.
 
 - adjust the scale so that this movement is easily noticable
 
