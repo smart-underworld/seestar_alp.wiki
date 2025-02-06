@@ -54,13 +54,13 @@ At the time of this writing, there are 2 active callback types, and 1 in develop
 
 This is intended to expand over time, as we identify additional use cases. Several have been proposed, and should be worked on as time allows. The intent of this guide is to make this infrastructure something that any developer could add to.
 
-## class BatteryWatch(EventCallback):
+## class BatteryWatch:
 A callback class to watch battery levels, so we can do a safe shutdown
 if the battery gets too low
 
 This callback class monitors the state of the battery, and will safely shutdown the scope, if it goes below a certain level. This has the advantage of running through the process to properly park the scope, if imaging below-horizon targets
 
-## SensorTempWatch(EventCallback)  (IN DEVELOPMENT)
+## SensorTempWatch  (IN DEVELOPMENT)
 A callback class to watch the sensor temp, and re-take darks if if changes more than a set value.
 
 When merged, this event will optionally
@@ -68,7 +68,7 @@ When merged, this event will optionally
 2. re-take darks
 3. resume imaging
 
-## class UserScriptEvent(EventCallback)
+## class UserScriptEvent
 
 As mentioned above, UserScriptEvents are initialized from the user_hooks subdir. The system will process files with a `.conf` or a `.hcon` extension. All others (like `.example`) are ignored.
 
