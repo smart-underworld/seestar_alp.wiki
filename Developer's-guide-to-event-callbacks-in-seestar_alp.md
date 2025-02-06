@@ -70,7 +70,8 @@ When merged, this event will optionally
 
 ## class UserScriptEvent(EventCallback)
 
-As mentioned above, UserScriptEvents are initialized from the user_hooks subdir.
+As mentioned above, UserScriptEvents are initialized from the user_hooks subdir. The system will process files with a `.conf` or a `.hcon` extension. All others (like `.example`) are ignored.
+
 The format for these hooks are in [HOCON](https://github.com/lightbend/config/blob/main/HOCON.md) format - a superset of JSON
 
 An example hook might look like the following:
