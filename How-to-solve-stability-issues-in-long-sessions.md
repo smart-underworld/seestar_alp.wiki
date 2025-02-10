@@ -2,7 +2,7 @@
 
 For members who are using Alp, but are having stability issues during long sessions, I suggest the following:
 
-1. Use static IP address to connect to your Seestars and SSC. Try not to use DNS to resolve network addresses. You can assign static IP addresses with your wiki router. Do not use named addresses.
+1. Use static IP address to connect to your Seestars and SSC. Try not to use DNS to resolve network addresses. You can assign static IP addresses with your wifi router. Do not use named addresses.
 
 2. Turn off Seestar auto dbe. My code now in main will automatically turn it off.
 
