@@ -18,6 +18,7 @@ A basic user guide can be found [here](https://github.com/smart-underworld/seest
 ## Standalone
 Pre-built standalone packages contain all python prerequisites in a .zip file
 - [Windows](https://github.com/smart-underworld/seestar_alp/wiki/Running-standalone:-Windows)
+- [MacOS](https://github.com/smart-underworld/seestar_alp/wiki/Running-standalone:-Mac)
 
 ## Source Code
 Standalone packages are not available on all operating systems.
