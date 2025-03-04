@@ -7,11 +7,13 @@ Install winget (if not already installed) from Microsoft Store (Listed as "App I
 ![image](https://github.com/user-attachments/assets/fb3ed2e8-91e2-4dda-9eda-78d1136a6078)
 
 
-### Install Visual Studio Build Tools:
 
 Open a powershell session and change directory to someplace that you want the seestar_alp code to be installed. These commands will create a new directory named seestar_alp and it will contain all of the source code.
  
-A few of the python libraries rely on some visual studio components, so we need to install those, copy and run the one following commands as appropriate for your OS.
+
+### Install Visual Studio Build Tools:
+
+A few of the python libraries rely on some visual studio components, so we need to install those, copy and run one of the following commands as appropriate for your OS.
 
 #### Windows 10:
 ```
