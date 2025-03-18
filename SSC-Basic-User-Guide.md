@@ -1,4 +1,4 @@
-*Based on Version: v2.4.0 (2025-01-10)*
+*Based on Version: v2.5.0 (2025-03-18)*
 
 **Note**: SSC is rapidly developing, so screenshots here may not exactly match later versions.
 
@@ -8,7 +8,8 @@ This Wiki page provides a brief overview of each SSC webpage with typical screen
 
 The menu bar appears on all SSC pages. The dropdown on the right-hand side shows each of the Seestars you have configured. Selecting a Seestar here will make the current page apply to that specific Seestar. At the bottom of the list is "SeeStar Federation," which applies the page to all connected Seestars.
 
-![Menu bar screenshot](https://github.com/user-attachments/assets/b7abf579-ff71-4b41-abb1-59134e8e6b1f)
+![Menu bar screenshot](https://github.com/user-attachments/assets/16a343e8-81e4-4ad0-92b8-aa1abb9b5406)
+
 
 At the bottom of every page, SSC version information is displayed.
 
@@ -20,6 +21,14 @@ The Home page shows basic information about which Seestars are connected. If non
 
 ![Home page screenshot](https://github.com/user-attachments/assets/fec3ee82-76b4-44b8-a3bf-b302aa543aec)
 
+# Startup
+
+The startup page brings together all the command options and status display for preparing the Seestar for operation once powered on. It also provides the place to refine thePolar Alignment of an EQ mounted scope.
+
+![Startup screenshot](https://github.com/user-attachments/assets/52a83a65-7754-47de-b0de-fc1d68a1390f)
+
+![PA refinement screenshot](https://github.com/user-attachments/assets/9275a158-7b6a-4840-882a-47ca6d217919)
+
 # Commands
 
 The top section shows the status of key activities for each Seestar, e.g., AutoFocus, Stacking, FilterWheel, etc. A green background indicates a normal state, while a red background indicates an error.
@@ -30,7 +39,8 @@ The lower section allows you to select and send commands from dropdown lists to 
 
 The Output box shows the status or information returned from the scope, which varies widely based on the command.
 
-![image](https://github.com/user-attachments/assets/0e58e43f-d13d-4507-a744-bae4879719d9)
+![image](https://github.com/user-attachments/assets/c9e0f38b-216c-4bb3-bd02-363d364cdbbd)
+
 
 # Guest Mode
 
@@ -91,18 +101,9 @@ Note: Planning is an experimental page so you must turn on the Experimental sett
 
 ![Forecast screenshot](https://github.com/user-attachments/assets/14e759e4-e1f4-43ab-8462-cb00745e11a9)
 
-# PA Refinement 
-
-This page (also previous labelled as Blind Polar Alignment) is used to help setup and EQ mounted Seestar and adjust the mount so that the scope is correctly polar aligned even if you cannot see Polaris.
-
-The page is only enabled if you have the Experimental flag set in the SCC Config.
-
-![image](https://github.com/user-attachments/assets/6849b273-54d4-4c18-b9b6-a6cf158e01bd)
-
-
 # Schedule
 
-The Schedule page is the core of SSC's automated observing. Here, users can combine activities for a whole night of observations. The top part shows scheduled activities (future updates may allow schedule editing). Import/export options are available.
+The Schedule page is the core of SSC's automated observing. Here, users can combine activities for a whole night of observations. The top part shows scheduled activities (future updates may allow schedule editing). Import/export options are available from the dropdown list.
 
 In the lower section, select items, configure them, and add to the schedule. Available options include:
 - Startup
