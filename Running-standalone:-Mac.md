@@ -12,7 +12,7 @@ The easiest way to install and run on Mac is to download a zip file that will al
 # Step 2 - Download
 * On the [releases](https://github.com/smart-underworld/seestar_alp/releases) page, the most current version will be on top.<br>
 * You will see > Assets, clicking this will display the versions available for download.<br>
-* For Mac, you will need to download the MacOS_seestar_alp.zip<br>
+* For Mac, you will need to choose the proper file based upon the cpu that you have.  If you have Apple silicon (M1-M4) download the MacOS_arm86_seestar_alp.zip. If you have Intel silicon download the MacOS_x86_seestar_alp.zip<br>
 * Your download will begin. Ensure it does not get blocked by your browser or anti-virus.
 
 ***
