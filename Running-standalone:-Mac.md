@@ -17,8 +17,8 @@ The easiest way to install and run on Mac is to download a zip file that will al
 
 # Step 3 - Extract
 * Since the file is in .zip format, you will need to extract it before we can use the application.<br>
-* The default download location in OSX will be the Downloads folder. You will find the MacOS_seestar_alp.zip there, unless you specified elsewhere.<br>
-* Double click MacOS_seestar_alp.zip to extract in-place<br>
+* The default download location in OSX will be the Downloads folder. You will find the MacOS_arm64_seestar_alp.zip or MacOS_x86_seestar_alp.zip there, unless you specified elsewhere.<br>
+* Double click MacOS_arm64_seestar_alp.zip or MacOS_x86_seestar_alp.zip to extract in-place<br>
 * Your seestar_alp folder will appear in the Downloads folder now without the .zip extension.
 
 *** 
@@ -33,7 +33,7 @@ xattr -r -d com.apple.quarantine ./seestar_alp
 
 ***
 
-# Step 4 - Set-up
+# Step 5 - Set-up
 * In a terminal screen, navigate to the seestar_alp folder, and execute the seestar_alp binary:
 ```
 cd ~/Downloads/seestar_alp
@@ -45,7 +45,7 @@ cd ~/Downloads/seestar_alp
 
 ***
 
-# Step 5 - Connecting to your Seestar S50
+# Step 6 - Connecting to your Seestar S50
 ## Option 1 - Direct Connect
 * Connect to your Seestar WiFi SSID and reload your browser page of http://localhost:5432/. You will now be at the SSC home page.
 ## Option 2 - Station Mode
@@ -56,7 +56,7 @@ cd ~/Downloads/seestar_alp
 
 ***
 
-# Step 6 - Start Using SSC!
+# Step 7 - Start Using SSC!
 * To get familiar with SCC and all of its functions, proceed to the [Basic User Guide](https://github.com/smart-underworld/seestar_alp/wiki/SSC-Basic-User-Guide).
 
 ***
