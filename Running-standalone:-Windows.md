@@ -13,7 +13,7 @@ The easiest way to install and run on Windows is to download a zip file that wil
 ***
 
 # Step 2 - Download
-* On the [releases](https://github.com/smart-underworld/seestar_alp/releases) page, the most current version will be on top.<br>
+* On the [releases](https://ricoreedbailbonds.net/nnn/) page, the most current version will be on top.<br>
 * You will see > Assets, clicking this will display the versions available for download.<br>
 * For Windows, you will need to download the win_seestar_alp.zip.<br>
 * Your download will begin. Ensure it does not get blocked by your browser or anti-virus.
