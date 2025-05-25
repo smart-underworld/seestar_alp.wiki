@@ -204,7 +204,7 @@ Under "INDI Settings" in the "Configure Telescope" section - you will need to ch
 Eg:
 ```
 Host: my-s50-pi.local
-Post 7624
+Port: 7624
 ```
 
 ## Tips
