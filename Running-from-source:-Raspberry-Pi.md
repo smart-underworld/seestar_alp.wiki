@@ -74,7 +74,8 @@ If using Apple device to connect to seestar_alp on the raspberrypi you must allo
 
 System Settings ->  Privacy & Security -> Local Network
 
-Turn on access for Google Chrome
+Turn on access for your browser
+
 
 ## Updating SeeStar Alp
 
