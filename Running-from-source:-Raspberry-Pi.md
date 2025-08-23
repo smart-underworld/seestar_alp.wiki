@@ -68,10 +68,12 @@ SeeStar in Station Mode connecting to the same wireless network as the SeeStar A
 ![SeeStar Alp](https://github.com/herseyc/herseyc/blob/main/images/seestar_alp_configuration.jpg)
 The Raspberry Pi running SeeStar Alp can also be set up as a [wireless access point as described here](https://github.com/smart-underworld/seestar_alp/wiki/Raspi-WiFi-Access-Point-%E2%80%90-Configuration-and-Troubleshooting).
 
-Note: 
+Note:
+ 
 If using Apple device to connect to seestar_alp on the raspberrypi you must allow the browser to access other devices on the local network
-Go to:
+
 System Settings ->  Privacy & Security -> Local Network
+
 Turn on access for Google Chrome
 
 ## Updating SeeStar Alp
