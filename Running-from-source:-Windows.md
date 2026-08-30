@@ -30,9 +30,9 @@ winget install Microsoft.VisualStudio.2022.BuildTools --force --override "--wait
 winget install Git.Git
 ```
 
-### Install Python 3.12:
+### Install Python 3.13:
 ```
-winget install Python.Python.3.12
+winget install Python.Python.3.13
 ```
 
 ### Use Git to install seestar_alp
