@@ -1,6 +1,6 @@
 # Authentication & the Interoperability PEM
 
-Starting with Seestar firmware **7.18+**, the telescope no longer answers local
+Starting with Seestar firmware **7.18+** (app version 3.1.1), the telescope no longer answers local
 API commands from a non‑localhost client until that client has completed a
 challenge‑response **authentication handshake**. If you point `seestar_alp` at a
 recent‑firmware scope and do nothing else, the scope will *stream events* but
